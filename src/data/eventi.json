@@ -1,4 +1,83 @@
 {
- "updated": null,
- "events": []
+ "updated": "2026-12-08T21:44:38.554Z",
+ "events": [
+  {
+   "id": "rotta-di-natale-passaporto-dei-bambini-nei-quattro-comuni-2026-12-06",
+   "category": "famiglie",
+   "title": "Rotta di Natale: passaporto dei bambini nei quattro Comuni",
+   "start": "2026-12-06",
+   "end": "2026-12-20",
+   "town": "Portofino",
+   "place": "Portofino, Santa Margherita, Rapallo e Zoagli",
+   "sponda": "portofino",
+   "url": "https://siviaggia.it/notizie/natale-tigullio-liguria-2026/609883/",
+   "sourceName": "SiViaggia",
+   "source": "redazione"
+  },
+  {
+   "id": "casa-dell-elfo-gedeone-a-villa-durazzo-2026-12-12",
+   "category": "famiglie",
+   "title": "Casa dell'Elfo Gedeone a Villa Durazzo",
+   "start": "2026-12-12",
+   "end": "2026-12-19",
+   "town": "Santa Margherita Ligure",
+   "place": "Villa Durazzo",
+   "sponda": "santa",
+   "url": "https://siviaggia.it/notizie/natale-tigullio-liguria-2026/609883/",
+   "sourceName": "SiViaggia",
+   "source": "redazione"
+  },
+  {
+   "id": "christmas-house-di-pachento-2026-12-12",
+   "category": "famiglie",
+   "title": "Christmas House di Pachento",
+   "start": "2026-12-12",
+   "end": "2026-12-19",
+   "town": "Rapallo",
+   "place": "Rapallo",
+   "sponda": "rapallo",
+   "url": "https://siviaggia.it/notizie/natale-tigullio-liguria-2026/609883/",
+   "sourceName": "SiViaggia",
+   "source": "redazione"
+  },
+  {
+   "id": "pedalata-di-natale-in-piazzetta-2026-12-12",
+   "category": "sport",
+   "title": "Pedalata di Natale in piazzetta",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "town": "Portofino",
+   "place": "Piazzetta di Portofino",
+   "sponda": "portofino",
+   "url": "https://siviaggia.it/notizie/natale-tigullio-liguria-2026/609883/",
+   "sourceName": "SiViaggia",
+   "source": "redazione"
+  },
+  {
+   "id": "la-casa-di-babbo-natale-nella-torre-saracena-2026-12-19",
+   "category": "famiglie",
+   "title": "La Casa di Babbo Natale nella Torre Saracena",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Zoagli",
+   "place": "Torre Saracena",
+   "sponda": "rapallo",
+   "url": "https://siviaggia.it/notizie/natale-tigullio-liguria-2026/609883/",
+   "sourceName": "SiViaggia",
+   "source": "redazione"
+  },
+  {
+   "id": "rotta-di-natale-festa-finale-e-premiazione-dei-bambini-2026-12-20",
+   "category": "famiglie",
+   "title": "Rotta di Natale: festa finale e premiazione dei bambini",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Zoagli",
+   "place": "Zoagli",
+   "sponda": "rapallo",
+   "url": "https://www.mentelocale.it/genova/147720-rotta-di-natale-quattro-comuni-del-tigullio-uniti-tra-eventi-e-un-passaporto-speciale.htm",
+   "sourceName": "Mentelocale",
+   "source": "redazione"
+  }
+ ]
 }

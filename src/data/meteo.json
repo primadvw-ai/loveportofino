@@ -1,31 +1,31 @@
 {
- "updated": null,
+ "updated": "2026-12-08T21:44:38.554Z",
  "points": [
   {
    "id": "portofino",
    "name": "Portofino",
    "lat": 44.3036,
    "lon": 9.2098,
-   "temp": null,
-   "code": null,
-   "wind": null,
-   "gust": null,
-   "dir": null,
-   "dirName": "",
-   "time": null
+   "temp": 11,
+   "code": 3,
+   "wind": 4.8,
+   "gust": 16.6,
+   "dir": 48,
+   "dirName": "NE",
+   "time": "2026-12-08T22:30"
   },
   {
    "id": "camogli",
    "name": "Camogli",
    "lat": 44.3497,
    "lon": 9.1555,
-   "temp": null,
-   "code": null,
-   "wind": null,
-   "gust": null,
-   "dir": null,
-   "dirName": "",
-   "time": null
+   "temp": 10.6,
+   "code": 3,
+   "wind": 9.7,
+   "gust": 15.8,
+   "dir": 31,
+   "dirName": "NE",
+   "time": "2026-12-08T22:30"
   }
  ]
 }
