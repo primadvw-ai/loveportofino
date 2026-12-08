@@ -1,0 +1,16 @@
+name: Estrai progetto
+on:
+  push:
+    paths: ['loveportofino-upload.zip']
+permissions:
+  contents: write
+jobs:
+  estrai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o -q loveportofino-upload.zip -d . && git rm -q loveportofino-upload.zip
+          git checkout HEAD -- .github
+          git config user.name "loveportofino-bot"; git config user.email "bot@loveportofino.eu"
+          git add -A; git commit -m "Estrai il progetto" && git push
