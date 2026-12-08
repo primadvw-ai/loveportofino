@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:44:38.554Z",
+ "updated": "2026-12-08T21:54:21.802Z",
  "points": [
   {
    "id": "portofino",
@@ -9,23 +9,23 @@
    "temp": 11,
    "code": 3,
    "wind": 4.8,
-   "gust": 16.6,
+   "gust": 18.7,
    "dir": 48,
    "dirName": "NE",
-   "time": "2026-12-08T22:30"
+   "time": "2026-12-08T22:45"
   },
   {
    "id": "camogli",
    "name": "Camogli",
    "lat": 44.3497,
    "lon": 9.1555,
-   "temp": 10.6,
+   "temp": 10.8,
    "code": 3,
-   "wind": 9.7,
-   "gust": 15.8,
+   "wind": 9.2,
+   "gust": 16.6,
    "dir": 31,
    "dirName": "NE",
-   "time": "2026-12-08T22:30"
+   "time": "2026-12-08T22:45"
   }
  ]
 }

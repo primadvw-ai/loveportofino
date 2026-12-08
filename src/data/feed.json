@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:44:38.554Z",
+  "updated": "2026-12-08T21:54:21.802Z",
   "items": [
     {
       "title": "Portofino: \"Matteo Viacava presidente del parco nazionale\"",
@@ -603,8 +603,8 @@
     }
   ],
   "network": {
-    "updated": "2026-12-08T21:44:48.361Z",
-    "live": 9,
+    "updated": "2026-12-08T21:54:35.324Z",
+    "live": 18,
     "items": {
       "it": [
         {
@@ -633,19 +633,19 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "Natale sul Lago Maggiore 2026: le Isole di Luce",
-          "s": "Dal 4 dicembre al 10 gennaio 2027 l'Isola Bella, l'Isola dei Pescatori, Baveno e Pallanza si accendono ogni sera",
+          "t": "A Pallanza il Natale si accende con un bosco incantato",
+          "s": "Tra le proposte del Natale di luce di Verbania spicca l'allestimento di piazza Pedroni, a Pallanza, trasformata in un piccolo bosco incantato.",
           "d": "2026-12-08",
-          "u": "https://lovemaggiore.eu/notizie/natale-sul-lago-maggiore-2026/",
-          "i": "https://lovemaggiore.eu/img/art-natale.jpg"
+          "u": "https://lovemaggiore.eu/notizie/a-pallanza-il-natale-si-accende-con-un-bosco-incantato/",
+          "i": "https://lovemaggiore.eu/img/loc-verbania.jpg"
         },
         {
           "p": "loveforte",
-          "t": "Dieci appuntamenti in Versilia per ricordare Giorgio Giannelli",
-          "s": "Un ciclo di dieci incontri in Versilia è dedicato alla memoria di Giorgio Giannelli. Per ora le informazioni disponibili sono poche.",
+          "t": "Seravezza Pozzi, al Buon Riposo la squadra reagisce e rimonta lo Scandicci",
+          "s": "Nel campionato di Serie D il Seravezza Pozzi ha giocato in casa contro lo Scandicci e ha ribaltato la partita partendo da una situazione di svantaggio.",
           "d": "2026-12-08",
-          "u": "https://loveforte.eu/notizie/dieci-appuntamenti-in-versilia-per-ricordare-giorgio-giannelli/",
-          "i": "https://loveforte.eu/img/hero-2.jpg"
+          "u": "https://loveforte.eu/notizie/seravezza-pozzi-al-buon-riposo-la-squadra-reagisce-e-rimonta-lo-scandi/",
+          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
         },
         {
           "p": "lovesanremo",
@@ -681,11 +681,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Natale in Costiera Amalfitana 2026: le luci di Atrani e la Calata della Stella",
-          "s": "Atrani è Luce fino al 15 gennaio 2027, la 146ª Calata della Stella la notte di Natale e i presepi dei borghi",
+          "t": "Atrani si illumina: presepi del Settecento e un libro sul Natale",
+          "s": "L'11 dicembre ad Atrani, nell'ambito di \"Atrani è Luce\", una mostra di presepi settecenteschi e la presentazione di un libro sulla storia del Natale.",
           "d": "2026-12-08",
-          "u": "https://loveamalfi.eu/notizie/natale-in-costiera-amalfitana-2026/",
-          "i": "https://loveamalfi.eu/img/art-natale.jpg"
+          "u": "https://loveamalfi.eu/notizie/atrani-si-illumina-presepi-del-settecento-e-un-libro-sul-natale/",
+          "i": "https://loveamalfi.eu/img/hero-4.jpg"
         },
         {
           "p": "lovesalento",
@@ -697,11 +697,11 @@
         },
         {
           "p": "lovetaormina",
-          "t": "Taormina in inverno: il mare, la neve sull'Etna e il centro senza folla",
-          "s": "Da novembre a marzo il clima resta mite e in giornata si passa dal mare alla neve",
+          "t": "Come arrivare a Taormina: aereo, treno, auto e bus",
+          "s": "L'aeroporto di Catania, la stazione Taormina-Giardini, l'autostrada A18 e i parcheggi",
           "d": "2026-12-08",
-          "u": "https://lovetaormina.eu/notizie/taormina-in-inverno/",
-          "i": "https://lovetaormina.eu/img/xp-etna.jpg"
+          "u": "https://lovetaormina.eu/notizie/come-arrivare-a-taormina/",
+          "i": "https://lovetaormina.eu/img/hero-4.jpg"
         },
         {
           "p": "lovesmeralda",
@@ -721,34 +721,34 @@
         },
         {
           "p": "lovecampiglio",
-          "t": "Il telemark mondiale sbarca a Pinzolo: pista pronta per la seconda prova di Coppa",
-          "s": "Pinzolo si prepara a ospitare la seconda tappa della Coppa del Mondo di telemark, con le piste pronte ad accogliere gli atleti.",
+          "t": "A Pinzolo si presenta un libro sulla storia della Cooperativa",
+          "s": "Venerdì 11 dicembre alle 20.30 la Casa della Cultura di Pinzolo ospita la presentazione di un volume dedicato alla Famiglia Cooperativa del paese.",
           "d": "2026-12-08",
-          "u": "https://lovecampiglio.eu/notizie/il-telemark-mondiale-sbarca-a-pinzolo-pista-pronta-per-la-seconda-prov/",
+          "u": "https://lovecampiglio.eu/notizie/a-pinzolo-si-presenta-un-libro-sulla-storia-della-cooperativa/",
           "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
         },
         {
           "p": "lovelivigno",
-          "t": "Livigno duty free: franchigie e cosa sapere prima dello shopping",
-          "s": "Livigno è zona extradoganale: carburante, alcolici, profumi ed elettronica costano meno, ma all'uscita valgono limiti precisi per quantità e valore.",
+          "t": "Atc Livigno, Luca Cusini guida il nuovo direttivo",
+          "s": "Eletto il nuovo consiglio dell'Associazione turismo e commercio di Livigno. Presidente Luca Cusini, vice Matteo Gianola. Si punta sulla programmazione di lungo periodo.",
           "d": "2026-12-08",
-          "u": "https://lovelivigno.eu/notizie/livigno-duty-free-cosa-sapere/",
-          "i": "https://lovelivigno.eu/img/art-dutyfree.jpg"
+          "u": "https://lovelivigno.eu/notizie/atc-livigno-luca-cusini-guida-il-nuovo-direttivo/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
         },
         {
           "p": "lovecervinia",
-          "t": "Come arrivare a Cervinia in auto, treno, bus e aereo",
-          "s": "Autostrada A5 fino a Châtillon e poi 28 km di strada regionale; treno fino a Châtillon-Saint-Vincent, bus e i tempi dagli aeroporti di Torino, Milano e Ginevra.",
+          "t": "Aria di Natale ai piedi del Cervino: fiaccolate e ospiti d'eccezione",
+          "s": "Valtournenche e Breuil-Cervinia si preparano alle feste 2026 con un programma che mette insieme fiaccolate e i nomi di Barmasse e Cazzanelli.",
           "d": "2026-12-08",
-          "u": "https://lovecervinia.eu/notizie/come-arrivare-a-cervinia/",
-          "i": "https://lovecervinia.eu/img/art-arrivare.jpg"
+          "u": "https://lovecervinia.eu/notizie/aria-di-natale-ai-piedi-del-cervino-fiaccolate-e-ospiti-d-eccezione/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
         },
         {
           "p": "lovecourmayeur",
-          "t": "La Thuile, lo sci dalla parte più autentica del Monte Bianco",
-          "s": "Un articolo di taglio turistico racconta La Thuile come meta per sciare lontano dalle rotte più battute del massiccio.",
+          "t": "Treno fino a Pré-Saint-Didier: la proposta popolare arriva in Consiglio regionale",
+          "s": "Depositata la proposta di legge per rilanciare la ferrovia Aosta-Pré-Saint-Didier. Primo passo verso un possibile referendum propositivo.",
           "d": "2026-12-07",
-          "u": "https://lovecourmayeur.eu/notizie/la-thuile-lo-sci-dalla-parte-piu-autentica-del-monte-bianco/",
+          "u": "https://lovecourmayeur.eu/notizie/treno-fino-a-pre-saint-didier-la-proposta-popolare-arriva-in-consiglio/",
           "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
@@ -769,19 +769,19 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "Come arrivare al Lago Maggiore: aereo, treno, auto e battello",
-          "s": "L'aeroporto di Malpensa, la ferrovia Milano-Domodossola, l'autostrada A26 e i traghetti tra le sponde",
+          "t": "Laveno si accende per Natale: folla al porto tra candele e barche illuminate",
+          "s": "Il porto antico di Laveno, sulla sponda lombarda del Lago Maggiore, si è riempito di visitatori per l'albero di candele e le luci sulle imbarcazioni.",
           "d": "2026-12-08",
-          "u": "https://lovemaggiore.eu/notizie/come-arrivare-al-lago-maggiore/",
-          "i": "https://lovemaggiore.eu/img/hero-2.jpg"
+          "u": "https://lovemaggiore.eu/notizie/laveno-si-accende-per-natale-folla-al-porto-tra-candele-e-barche-illum/",
+          "i": "https://lovemaggiore.eu/img/xp-caterina.jpg"
         },
         {
           "p": "loveforte",
-          "t": "Natale a Pietrasanta: un weekend tra bancarelle, concerti e giochi per i più piccoli",
-          "s": "Il centro di Pietrasanta si prepara a un fine settimana natalizio con mercatini, musica nel Duomo e spettacoli pensati per i bambini.",
+          "t": "Forte dei Marmi, alberghi rinnovati ma il Capodanno resta più sobrio senza la Capannina",
+          "s": "Gli hotel di Forte dei Marmi si rifanno il look, ma per la notte di San Silvestro il clima è meno vivace. A pesare è l'assenza della Capannina.",
           "d": "2026-12-08",
-          "u": "https://loveforte.eu/notizie/natale-a-pietrasanta-un-weekend-tra-bancarelle-concerti-e-giochi-per-i/",
-          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
+          "u": "https://loveforte.eu/notizie/forte-dei-marmi-alberghi-rinnovati-ma-il-capodanno-resta-piu-sobrio-se/",
+          "i": "https://loveforte.eu/img/loc-forte.jpg"
         },
         {
           "p": "lovesanremo",
@@ -809,11 +809,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Come arrivare in Costiera Amalfitana: aereo, treno, bus e traghetto",
-          "s": "L'aeroporto di Napoli, le stazioni di Salerno e Sorrento, i bus sulla Statale 163 e i traghetti",
+          "t": "A Ravello il Natale arriva su un trenino ai Giardini di Monsignore",
+          "s": "Ai Giardini di Monsignore, a Ravello, torna il villaggio di Babbo Natale, con un'atmosfera dedicata alle famiglie e ai più piccoli.",
           "d": "2026-12-08",
-          "u": "https://loveamalfi.eu/notizie/come-arrivare-in-costiera-amalfitana/",
-          "i": "https://loveamalfi.eu/img/hero-1.jpg"
+          "u": "https://loveamalfi.eu/notizie/a-ravello-il-natale-arriva-su-un-trenino-ai-giardini-di-monsignore/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovesalento",
@@ -841,27 +841,27 @@
         },
         {
           "p": "lovecampiglio",
-          "t": "A Pinzolo si presenta un libro sulla storia della Cooperativa",
-          "s": "Venerdì 11 dicembre alle 20.30 la Casa della Cultura di Pinzolo ospita la presentazione di un volume dedicato alla Famiglia Cooperativa del paese.",
+          "t": "Il telemark mondiale sbarca a Pinzolo: pista pronta per la seconda prova di Coppa",
+          "s": "Pinzolo si prepara a ospitare la seconda tappa della Coppa del Mondo di telemark, con le piste pronte ad accogliere gli atleti.",
           "d": "2026-12-08",
-          "u": "https://lovecampiglio.eu/notizie/a-pinzolo-si-presenta-un-libro-sulla-storia-della-cooperativa/",
+          "u": "https://lovecampiglio.eu/notizie/il-telemark-mondiale-sbarca-a-pinzolo-pista-pronta-per-la-seconda-prov/",
           "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
         },
         {
           "p": "lovelivigno",
-          "t": "Come arrivare a Livigno in auto, treno e bus",
-          "s": "Il Passo del Foscagno aperto tutto l'anno, il tunnel Munt la Schera dalla Svizzera, il treno fino a Tirano o Zernez e i bus per il paese.",
+          "t": "Sciare in Lombardia: Livigno in cima alla classifica dei prezzi dello skipass giornaliero",
+          "s": "Un confronto sui costi di una giornata sulle piste lombarde vede Livigno come la località più cara. Più accessibili Maniva e Borno, nel Bresciano.",
           "d": "2026-12-08",
-          "u": "https://lovelivigno.eu/notizie/come-arrivare-a-livigno/",
-          "i": "https://lovelivigno.eu/img/art-arrivare.jpg"
+          "u": "https://lovelivigno.eu/notizie/sciare-in-lombardia-livigno-in-cima-alla-classifica-dei-prezzi-dello-s/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
         },
         {
           "p": "lovecervinia",
-          "t": "Da Cervinia a Zermatt: sugli sci o in funivia, come si fa",
-          "s": "Con lo skipass internazionale si scia sui due versanti; senza sci c'è il Matterhorn Alpine Crossing, attraverso il Piccolo Cervino a 3.821 metri.",
+          "t": "Acqua da bollire prima dell'uso in cucina a Valtournenche",
+          "s": "A Valtournenche è scattato l'obbligo di bollire l'acqua destinata agli usi alimentari. Ecco cosa significa per residenti e visitatori.",
           "d": "2026-12-08",
-          "u": "https://lovecervinia.eu/notizie/da-cervinia-a-zermatt/",
-          "i": "https://lovecervinia.eu/img/art-zermatt.jpg"
+          "u": "https://lovecervinia.eu/notizie/acqua-da-bollire-prima-dell-uso-in-cucina-a-valtournenche/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
         },
         {
           "p": "lovecomo",
@@ -881,18 +881,18 @@
         },
         {
           "p": "lovecortina",
-          "t": "Kralerland torna a Cortina: il Natale ampezzano riparte con la seconda edizione",
-          "s": "Cortina si prepara alle feste con la seconda edizione di Kralerland, l'iniziativa che porta l'atmosfera natalizia in paese.",
+          "t": "Benessere e longevità: Valmont sceglie il Rosapetra di Cortina",
+          "s": "Il marchio Valmont arriva a Cortina d'Ampezzo e porta il tema della longevità al Rosapetra.",
           "d": "2026-12-07",
-          "u": "https://lovecortina.eu/notizie/kralerland-torna-a-cortina-il-natale-ampezzano-riparte-con-la-seconda/",
+          "u": "https://lovecortina.eu/notizie/benessere-e-longevita-valmont-sceglie-il-rosapetra-di-cortina/",
           "i": "https://lovecortina.eu/img/loc-cortina.jpg"
         },
         {
           "p": "lovecourmayeur",
-          "t": "Rhémy de Noël, il Natale dei bambini a Courmayeur",
-          "s": "Per tutto dicembre Piazza Petigax diventa il villaggio di Rhémy de Noël, il Babbo Natale di Courmayeur, con installazioni, percorsi, laboratori e foto ricordo.",
+          "t": "Skipass più cari: i rincari toccano anche Courmayeur",
+          "s": "Sciare costa di più: i prezzi degli skipass salgono in diverse località alpine, tra cui Courmayeur, Bormio e Bardonecchia.",
           "d": "2026-12-07",
-          "u": "https://lovecourmayeur.eu/notizie/rhemy-de-noel-il-natale-dei-bambini-a-courmayeur/",
+          "u": "https://lovecourmayeur.eu/notizie/skipass-piu-cari-i-rincari-toccano-anche-courmayeur/",
           "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
         },
         {
@@ -913,11 +913,11 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "Isole Borromee: come visitarle in una giornata",
-          "s": "Battelli, biglietti e ordine di visita tra Isola Bella, Isola dei Pescatori e Isola Madre",
+          "t": "Isole di Luce, l'inverno del Lago Maggiore si accende",
+          "s": "Lo spettacolo Isole di Luce porta la magia invernale sul Lago Maggiore. Cosa sapere prima di organizzare la visita e dove cercare le informazioni aggiornate.",
           "d": "2026-12-08",
-          "u": "https://lovemaggiore.eu/notizie/isole-borromee-come-visitarle/",
-          "i": "https://lovemaggiore.eu/img/hero-4.jpg"
+          "u": "https://lovemaggiore.eu/notizie/isole-di-luce-l-inverno-del-lago-maggiore-si-accende/",
+          "i": "https://lovemaggiore.eu/img/hero-1.jpg"
         },
         {
           "p": "loveforte",
@@ -955,19 +955,19 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "Weihnachten am Lago Maggiore 2026: die Isole di Luce",
-          "s": "Vom 4. Dezember bis 10. Januar 2027 leuchten Isola Bella, Isola dei Pescatori, Baveno und Pallanza jeden Abend",
+          "t": "Zauberwald in Pallanza: Weihnachtslicht in Verbania",
+          "s": "Beim Lichterweihnachten von Verbania fällt vor allem die Gestaltung der Piazza Pedroni in Pallanza auf, die zu einem kleinen Zauberwald wird.",
           "d": "2026-12-08",
-          "u": "https://lovemaggiore.eu/de/news/natale-sul-lago-maggiore-2026/",
-          "i": "https://lovemaggiore.eu/img/art-natale.jpg"
+          "u": "https://lovemaggiore.eu/de/news/a-pallanza-il-natale-si-accende-con-un-bosco-incantato/",
+          "i": "https://lovemaggiore.eu/img/loc-verbania.jpg"
         },
         {
           "p": "loveforte",
-          "t": "Zehn Veranstaltungen in der Versilia zum Gedenken an Giorgio Giannelli",
-          "s": "Eine Reihe von zehn Treffen in der Versilia erinnert an Giorgio Giannelli. Bisher sind nur wenige Details bekannt.",
+          "t": "Seravezza Pozzi dreht im Stadion Buon Riposo die Partie gegen Scandicci",
+          "s": "In der Serie D hat der Seravezza Pozzi zu Hause gegen Scandicci einen Rückstand aufgeholt und die Begegnung gedreht.",
           "d": "2026-12-08",
-          "u": "https://loveforte.eu/de/news/dieci-appuntamenti-in-versilia-per-ricordare-giorgio-giannelli/",
-          "i": "https://loveforte.eu/img/hero-2.jpg"
+          "u": "https://loveforte.eu/de/news/seravezza-pozzi-al-buon-riposo-la-squadra-reagisce-e-rimonta-lo-scandi/",
+          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
         },
         {
           "p": "lovesanremo",
@@ -1003,11 +1003,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Weihnachten an der Amalfiküste 2026: die Lichter von Atrani und die Calata della Stella",
-          "s": "Atrani è Luce bis 15. Januar 2027, die 146. Calata della Stella in der Heiligen Nacht und die Krippen der Dörfer",
+          "t": "Atrani im Lichterglanz: Krippen aus dem 18. Jahrhundert und ein Buch zu Weihnachten",
+          "s": "Am 11. Dezember zeigt Atrani im Rahmen von \"Atrani è Luce\" eine Ausstellung historischer Krippen und stellt ein Buch zur Geschichte von Weihnachten vor.",
           "d": "2026-12-08",
-          "u": "https://loveamalfi.eu/de/news/natale-in-costiera-amalfitana-2026/",
-          "i": "https://loveamalfi.eu/img/art-natale.jpg"
+          "u": "https://loveamalfi.eu/de/news/atrani-si-illumina-presepi-del-settecento-e-un-libro-sul-natale/",
+          "i": "https://loveamalfi.eu/img/hero-4.jpg"
         },
         {
           "p": "lovesalento",
@@ -1019,11 +1019,11 @@
         },
         {
           "p": "lovetaormina",
-          "t": "Taormina im Winter: das Meer, Schnee auf dem Ätna und ein Zentrum ohne Gedränge",
-          "s": "Von November bis März bleibt das Klima mild, und an einem Tag geht es vom Meer in den Schnee",
+          "t": "Weihnachten in Taormina 2026: \"Il Natale con la vista più bella\"",
+          "s": "Vom 29. November bis 6. Januar 2027: die Lichter von Dolce&Gabbana auf der Piazza IX Aprile, das Haus des Weihnachtsmanns und der Markt auf der Piazza del Carmine",
           "d": "2026-12-08",
-          "u": "https://lovetaormina.eu/de/news/taormina-in-inverno/",
-          "i": "https://lovetaormina.eu/img/xp-etna.jpg"
+          "u": "https://lovetaormina.eu/de/news/natale-a-taormina-2026/",
+          "i": "https://lovetaormina.eu/img/art-natale.jpg"
         },
         {
           "p": "lovesmeralda",
@@ -1043,34 +1043,34 @@
         },
         {
           "p": "lovecampiglio",
-          "t": "Telemark-Weltcup in Pinzolo: Pisten für das zweite Rennen bereit",
-          "s": "Pinzolo richtet die zweite Station des Telemark-Weltcups aus. Die Pisten sind für die Athleten vorbereitet.",
+          "t": "Pinzolo: Buchvorstellung zur Geschichte der Genossenschaft",
+          "s": "Am Freitag, 11. Dezember, um 20.30 Uhr wird im Kulturhaus von Pinzolo ein Buch über die örtliche Genossenschaft vorgestellt.",
           "d": "2026-12-08",
-          "u": "https://lovecampiglio.eu/de/news/il-telemark-mondiale-sbarca-a-pinzolo-pista-pronta-per-la-seconda-prov/",
+          "u": "https://lovecampiglio.eu/de/news/a-pinzolo-si-presenta-un-libro-sulla-storia-della-cooperativa/",
           "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
         },
         {
           "p": "lovelivigno",
-          "t": "Livigno zollfrei: Freimengen und was man vor dem Einkauf wissen sollte",
-          "s": "Livigno ist Zollausschlussgebiet: Treibstoff, Spirituosen, Parfum und Elektronik sind günstiger, bei der Ausreise gelten aber klare Mengen- und Wertgrenzen.",
+          "t": "Atc Livigno: Luca Cusini führt den neuen Vorstand",
+          "s": "Der Tourismus- und Handelsverband von Livigno hat einen neuen Vorstand gewählt. Präsident ist Luca Cusini, Vize Matteo Gianola. Im Fokus steht die langfristige Planung.",
           "d": "2026-12-08",
-          "u": "https://lovelivigno.eu/de/news/livigno-duty-free-cosa-sapere/",
-          "i": "https://lovelivigno.eu/img/art-dutyfree.jpg"
+          "u": "https://lovelivigno.eu/de/news/atc-livigno-luca-cusini-guida-il-nuovo-direttivo/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
         },
         {
           "p": "lovecervinia",
-          "t": "Anreise nach Cervinia mit Auto, Bahn, Bus und Flugzeug",
-          "s": "Autobahn A5 bis Châtillon, dann 28 km Regionalstraße; Bahn bis Châtillon-Saint-Vincent, Busse und die Fahrzeiten von den Flughäfen Turin, Mailand und Genf.",
+          "t": "Weihnachtsstimmung am Fuß des Matterhorns: Fackelzüge und besondere Gäste",
+          "s": "Valtournenche und Breuil-Cervinia bereiten die Feiertage 2026 mit einem Programm vor, in dem Fackelzüge und die Namen Barmasse und Cazzanelli auftauchen.",
           "d": "2026-12-08",
-          "u": "https://lovecervinia.eu/de/news/come-arrivare-a-cervinia/",
-          "i": "https://lovecervinia.eu/img/art-arrivare.jpg"
+          "u": "https://lovecervinia.eu/de/news/aria-di-natale-ai-piedi-del-cervino-fiaccolate-e-ospiti-d-eccezione/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
         },
         {
           "p": "lovecourmayeur",
-          "t": "La Thuile: Skifahren auf der wilderen Seite des Montblanc",
-          "s": "Ein Reiseartikel stellt La Thuile als Skiziel abseits der bekanntesten Routen des Montblanc-Massivs vor.",
+          "t": "Zug bis Pré-Saint-Didier: Bürgerinitiative erreicht den Regionalrat",
+          "s": "Der Gesetzesvorschlag zur Wiederbelebung der Bahnlinie Aosta-Pré-Saint-Didier ist eingereicht. Es ist der erste Schritt zu einem möglichen Volksentscheid.",
           "d": "2026-12-07",
-          "u": "https://lovecourmayeur.eu/de/news/la-thuile-lo-sci-dalla-parte-piu-autentica-del-monte-bianco/",
+          "u": "https://lovecourmayeur.eu/de/news/treno-fino-a-pre-saint-didier-la-proposta-popolare-arriva-in-consiglio/",
           "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
@@ -1091,19 +1091,19 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "Anreise zum Lago Maggiore: Flug, Bahn, Auto und Schiff",
-          "s": "Der Flughafen Malpensa, die Bahn Mailand-Domodossola, die Autobahn A26 und die Fähren zwischen den Ufern",
+          "t": "Weihnachtsglanz in Laveno: Viele Besucher im alten Hafen bei Kerzenbaum und Lichtern auf den Booten",
+          "s": "Im alten Hafen von Laveno am lombardischen Ufer des Lago Maggiore drängten sich die Gäste: Ein Kerzenbaum und beleuchtete Boote sorgten für Festtagsstimmung.",
           "d": "2026-12-08",
-          "u": "https://lovemaggiore.eu/de/news/come-arrivare-al-lago-maggiore/",
-          "i": "https://lovemaggiore.eu/img/hero-2.jpg"
+          "u": "https://lovemaggiore.eu/de/news/laveno-si-accende-per-natale-folla-al-porto-tra-candele-e-barche-illum/",
+          "i": "https://lovemaggiore.eu/img/xp-caterina.jpg"
         },
         {
           "p": "loveforte",
-          "t": "Weihnachten in Pietrasanta: Märkte, Konzerte und Kinderprogramm an einem Wochenende",
-          "s": "Pietrasanta stimmt sich auf ein Weihnachtswochenende ein: mit Weihnachtsmärkten, Musik im Dom und Aufführungen für Kinder.",
+          "t": "Forte dei Marmi: Hotels werden erneuert, doch Silvester fällt ohne die Capannina ruhiger aus",
+          "s": "Die Hotels in Forte dei Marmi frischen ihr Erscheinungsbild auf. Die Silvesternacht wirkt jedoch weniger lebhaft, denn die Capannina fehlt.",
           "d": "2026-12-08",
-          "u": "https://loveforte.eu/de/news/natale-a-pietrasanta-un-weekend-tra-bancarelle-concerti-e-giochi-per-i/",
-          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
+          "u": "https://loveforte.eu/de/news/forte-dei-marmi-alberghi-rinnovati-ma-il-capodanno-resta-piu-sobrio-se/",
+          "i": "https://loveforte.eu/img/loc-forte.jpg"
         },
         {
           "p": "lovesanremo",
@@ -1131,11 +1131,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Anreise an die Amalfiküste: Flug, Bahn, Bus und Fähre",
-          "s": "Der Flughafen Neapel, die Bahnhöfe Salerno und Sorrent, die Busse auf der SS163 und die Fähren",
+          "t": "Ravello: Weihnachtszug hält in den Giardini di Monsignore",
+          "s": "In den Giardini di Monsignore in Ravello öffnet wieder das Weihnachtsdorf des Weihnachtsmanns, vor allem für Familien und Kinder.",
           "d": "2026-12-08",
-          "u": "https://loveamalfi.eu/de/news/come-arrivare-in-costiera-amalfitana/",
-          "i": "https://loveamalfi.eu/img/hero-1.jpg"
+          "u": "https://loveamalfi.eu/de/news/a-ravello-il-natale-arriva-su-un-trenino-ai-giardini-di-monsignore/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovesalento",
@@ -1147,11 +1147,11 @@
         },
         {
           "p": "lovetaormina",
-          "t": "Weihnachten in Taormina 2026: \"Il Natale con la vista più bella\"",
-          "s": "Vom 29. November bis 6. Januar 2027: die Lichter von Dolce&Gabbana auf der Piazza IX Aprile, das Haus des Weihnachtsmanns und der Markt auf der Piazza del Carmine",
+          "t": "Anreise nach Taormina: Flug, Bahn, Auto und Bus",
+          "s": "Der Flughafen Catania, der Bahnhof Taormina-Giardini, die Autobahn A18 und die Parkplätze",
           "d": "2026-12-08",
-          "u": "https://lovetaormina.eu/de/news/natale-a-taormina-2026/",
-          "i": "https://lovetaormina.eu/img/art-natale.jpg"
+          "u": "https://lovetaormina.eu/de/news/come-arrivare-a-taormina/",
+          "i": "https://lovetaormina.eu/img/hero-4.jpg"
         },
         {
           "p": "lovesmeralda",
@@ -1163,27 +1163,27 @@
         },
         {
           "p": "lovecampiglio",
-          "t": "Pinzolo: Buchvorstellung zur Geschichte der Genossenschaft",
-          "s": "Am Freitag, 11. Dezember, um 20.30 Uhr wird im Kulturhaus von Pinzolo ein Buch über die örtliche Genossenschaft vorgestellt.",
+          "t": "Telemark-Weltcup in Pinzolo: Pisten für das zweite Rennen bereit",
+          "s": "Pinzolo richtet die zweite Station des Telemark-Weltcups aus. Die Pisten sind für die Athleten vorbereitet.",
           "d": "2026-12-08",
-          "u": "https://lovecampiglio.eu/de/news/a-pinzolo-si-presenta-un-libro-sulla-storia-della-cooperativa/",
+          "u": "https://lovecampiglio.eu/de/news/il-telemark-mondiale-sbarca-a-pinzolo-pista-pronta-per-la-seconda-prov/",
           "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
         },
         {
           "p": "lovelivigno",
-          "t": "Anreise nach Livigno mit Auto, Bahn und Bus",
-          "s": "Der ganzjährig offene Foscagnopass, der Tunnel Munt la Schera aus der Schweiz, die Bahn bis Tirano oder Zernez und die Busse in den Ort.",
+          "t": "Skifahren in der Lombardei: Livigno hat den teuersten Tagesskipass",
+          "s": "Ein Preisvergleich für einen Skitag in der Lombardei sieht Livigno an der Spitze. Günstiger bleiben Maniva und Borno in der Provinz Brescia.",
           "d": "2026-12-08",
-          "u": "https://lovelivigno.eu/de/news/come-arrivare-a-livigno/",
-          "i": "https://lovelivigno.eu/img/art-arrivare.jpg"
+          "u": "https://lovelivigno.eu/de/news/sciare-in-lombardia-livigno-in-cima-alla-classifica-dei-prezzi-dello-s/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
         },
         {
           "p": "lovecervinia",
-          "t": "Von Cervinia nach Zermatt: auf Ski oder mit der Seilbahn",
-          "s": "Mit dem internationalen Skipass fährt man auf beiden Seiten; ohne Ski gibt es den Matterhorn Alpine Crossing über das Klein Matterhorn auf 3.821 Metern.",
+          "t": "Valtournenche: Leitungswasser für Speisen und Getränke abkochen",
+          "s": "In Valtournenche gilt eine Abkochpflicht für Wasser, das für Lebensmittel verwendet wird. Was das für Einheimische und Gäste bedeutet.",
           "d": "2026-12-08",
-          "u": "https://lovecervinia.eu/de/news/da-cervinia-a-zermatt/",
-          "i": "https://lovecervinia.eu/img/art-zermatt.jpg"
+          "u": "https://lovecervinia.eu/de/news/acqua-da-bollire-prima-dell-uso-in-cucina-a-valtournenche/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
         },
         {
           "p": "lovecomo",
@@ -1203,18 +1203,18 @@
         },
         {
           "p": "lovecortina",
-          "t": "Kralerland kehrt nach Cortina zurück: Weihnachtszauber in der zweiten Auflage",
-          "s": "Cortina stimmt sich mit der zweiten Ausgabe von Kralerland auf die Festtage ein.",
+          "t": "Wellness und Langlebigkeit: Valmont im Rosapetra in Cortina",
+          "s": "Die Marke Valmont kommt nach Cortina d'Ampezzo und bringt das Thema Langlebigkeit ins Rosapetra.",
           "d": "2026-12-07",
-          "u": "https://lovecortina.eu/de/news/kralerland-torna-a-cortina-il-natale-ampezzano-riparte-con-la-seconda/",
+          "u": "https://lovecortina.eu/de/news/benessere-e-longevita-valmont-sceglie-il-rosapetra-di-cortina/",
           "i": "https://lovecortina.eu/img/loc-cortina.jpg"
         },
         {
           "p": "lovecourmayeur",
-          "t": "Rhémy de Noël: Weihnachten für Kinder in Courmayeur",
-          "s": "Den ganzen Dezember über wird die Piazza Petigax zum Dorf von Rhémy de Noël, dem Weihnachtsmann von Courmayeur, mit Installationen, Rundgängen, Workshop und Erinnerungsfotos.",
+          "t": "Skipässe werden teurer: Auch Courmayeur ist betroffen",
+          "s": "Skifahren kostet mehr: Die Preise für Skipässe steigen in mehreren Alpenorten, darunter Courmayeur, Bormio und Bardonecchia.",
           "d": "2026-12-07",
-          "u": "https://lovecourmayeur.eu/de/news/rhemy-de-noel-il-natale-dei-bambini-a-courmayeur/",
+          "u": "https://lovecourmayeur.eu/de/news/skipass-piu-cari-i-rincari-toccano-anche-courmayeur/",
           "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
         },
         {
@@ -1235,11 +1235,11 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "Borromäische Inseln: so besucht man sie an einem Tag",
-          "s": "Schiffe, Tickets und Reihenfolge zwischen Isola Bella, Isola dei Pescatori und Isola Madre",
+          "t": "Isole di Luce: der Lago Maggiore leuchtet im Winter",
+          "s": "Das Lichtspektakel Isole di Luce bringt winterlichen Zauber an den Lago Maggiore. Was Besucher vor der Planung wissen sollten.",
           "d": "2026-12-08",
-          "u": "https://lovemaggiore.eu/de/news/isole-borromee-come-visitarle/",
-          "i": "https://lovemaggiore.eu/img/hero-4.jpg"
+          "u": "https://lovemaggiore.eu/de/news/isole-di-luce-l-inverno-del-lago-maggiore-si-accende/",
+          "i": "https://lovemaggiore.eu/img/hero-1.jpg"
         },
         {
           "p": "loveforte",
@@ -1277,19 +1277,19 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "Christmas on Lake Maggiore 2026: the Isole di Luce",
-          "s": "From 4 December to 10 January 2027 Isola Bella, Isola dei Pescatori, Baveno and Pallanza light up every evening",
+          "t": "An enchanted forest of lights lights up Pallanza",
+          "s": "Among the highlights of Verbania's Christmas of Light is Piazza Pedroni in Pallanza, turned into a small enchanted forest.",
           "d": "2026-12-08",
-          "u": "https://lovemaggiore.eu/en/news/natale-sul-lago-maggiore-2026/",
-          "i": "https://lovemaggiore.eu/img/art-natale.jpg"
+          "u": "https://lovemaggiore.eu/en/news/a-pallanza-il-natale-si-accende-con-un-bosco-incantato/",
+          "i": "https://lovemaggiore.eu/img/loc-verbania.jpg"
         },
         {
           "p": "loveforte",
-          "t": "Ten events across Versilia to remember Giorgio Giannelli",
-          "s": "A series of ten meetings in Versilia honours the memory of Giorgio Giannelli. Few details are available for now.",
+          "t": "Seravezza Pozzi fight back at Buon Riposo against Scandicci",
+          "s": "In Serie D, Seravezza Pozzi played at home against Scandicci and turned the match around after falling behind.",
           "d": "2026-12-08",
-          "u": "https://loveforte.eu/en/news/dieci-appuntamenti-in-versilia-per-ricordare-giorgio-giannelli/",
-          "i": "https://loveforte.eu/img/hero-2.jpg"
+          "u": "https://loveforte.eu/en/news/seravezza-pozzi-al-buon-riposo-la-squadra-reagisce-e-rimonta-lo-scandi/",
+          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
         },
         {
           "p": "lovesanremo",
@@ -1325,11 +1325,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Christmas on the Amalfi Coast 2026: the Atrani lights and the Calata della Stella",
-          "s": "Atrani è Luce until 15 January 2027, the 146th Calata della Stella on Christmas night and the village nativity scenes",
+          "t": "Atrani Lights Up: 18th-Century Nativity Scenes and a Book on Christmas",
+          "s": "On 11 December, Atrani hosts an exhibition of 18th-century nativity scenes and a book presentation on the history of Christmas, part of \"Atrani è Luce\".",
           "d": "2026-12-08",
-          "u": "https://loveamalfi.eu/en/news/natale-in-costiera-amalfitana-2026/",
-          "i": "https://loveamalfi.eu/img/art-natale.jpg"
+          "u": "https://loveamalfi.eu/en/news/atrani-si-illumina-presepi-del-settecento-e-un-libro-sul-natale/",
+          "i": "https://loveamalfi.eu/img/hero-4.jpg"
         },
         {
           "p": "lovesalento",
@@ -1341,11 +1341,11 @@
         },
         {
           "p": "lovetaormina",
-          "t": "Taormina in winter: the sea, snow on Etna and a centre without the crowds",
-          "s": "From November to March the climate stays mild and in a day you can go from the sea to the snow",
+          "t": "Getting to Taormina: plane, train, car and bus",
+          "s": "Catania airport, Taormina-Giardini station, the A18 motorway and the car parks",
           "d": "2026-12-08",
-          "u": "https://lovetaormina.eu/en/news/taormina-in-inverno/",
-          "i": "https://lovetaormina.eu/img/xp-etna.jpg"
+          "u": "https://lovetaormina.eu/en/news/come-arrivare-a-taormina/",
+          "i": "https://lovetaormina.eu/img/hero-4.jpg"
         },
         {
           "p": "lovesmeralda",
@@ -1365,34 +1365,34 @@
         },
         {
           "p": "lovecampiglio",
-          "t": "Telemark World Cup comes to Pinzolo: slopes ready for the second race",
-          "s": "Pinzolo is set to host the second stage of the Telemark World Cup, with its slopes ready for the athletes.",
+          "t": "Pinzolo to Host Book Launch on the Local Cooperative's History",
+          "s": "On Friday 11 December at 8.30 pm, Pinzolo's Casa della Cultura presents a book about the town's Famiglia Cooperativa.",
           "d": "2026-12-08",
-          "u": "https://lovecampiglio.eu/en/news/il-telemark-mondiale-sbarca-a-pinzolo-pista-pronta-per-la-seconda-prov/",
+          "u": "https://lovecampiglio.eu/en/news/a-pinzolo-si-presenta-un-libro-sulla-storia-della-cooperativa/",
           "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
         },
         {
           "p": "lovelivigno",
-          "t": "Livigno duty free: allowances and what to know before you shop",
-          "s": "Livigno is outside the customs territory: fuel, spirits, perfume and electronics cost less, but clear quantity and value limits apply when you leave.",
+          "t": "Luca Cusini takes the helm of Atc Livigno's new board",
+          "s": "Livigno's tourism and commerce association has elected a new board. Luca Cusini is president, Matteo Gianola vice president, with a focus on long-term planning.",
           "d": "2026-12-08",
-          "u": "https://lovelivigno.eu/en/news/livigno-duty-free-cosa-sapere/",
-          "i": "https://lovelivigno.eu/img/art-dutyfree.jpg"
+          "u": "https://lovelivigno.eu/en/news/atc-livigno-luca-cusini-guida-il-nuovo-direttivo/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
         },
         {
           "p": "lovecervinia",
-          "t": "How to get to Cervinia by car, train, bus and plane",
-          "s": "The A5 motorway to Châtillon, then 28 km of regional road; train to Châtillon-Saint-Vincent, buses and drive times from Turin, Milan and Geneva airports.",
+          "t": "Christmas Spirit at the Foot of the Matterhorn: Torchlight Walks and Local Names",
+          "s": "Valtournenche and Breuil-Cervinia are getting ready for the 2026 holidays with a programme featuring torchlight processions and the names Barmasse and Cazzanelli.",
           "d": "2026-12-08",
-          "u": "https://lovecervinia.eu/en/news/come-arrivare-a-cervinia/",
-          "i": "https://lovecervinia.eu/img/art-arrivare.jpg"
+          "u": "https://lovecervinia.eu/en/news/aria-di-natale-ai-piedi-del-cervino-fiaccolate-e-ospiti-d-eccezione/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
         },
         {
           "p": "lovecourmayeur",
-          "t": "La Thuile: skiing on the wilder side of Mont Blanc",
-          "s": "A travel article presents La Thuile as a ski destination away from the busiest routes of the Mont Blanc massif.",
+          "t": "A train to Pré-Saint-Didier: citizens' bill reaches the Regional Council",
+          "s": "The bill to revive the Aosta-Pré-Saint-Didier railway has been filed. It is the first step toward a possible referendum.",
           "d": "2026-12-07",
-          "u": "https://lovecourmayeur.eu/en/news/la-thuile-lo-sci-dalla-parte-piu-autentica-del-monte-bianco/",
+          "u": "https://lovecourmayeur.eu/en/news/treno-fino-a-pre-saint-didier-la-proposta-popolare-arriva-in-consiglio/",
           "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
@@ -1413,19 +1413,19 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "Getting to Lake Maggiore: plane, train, car and boat",
-          "s": "Malpensa airport, the Milan-Domodossola railway, the A26 motorway and the cross-lake ferries",
+          "t": "Laveno lights up for Christmas: crowds at the old harbour for the candle tree and illuminated boats",
+          "s": "The old harbour of Laveno, on the Lombard shore of Lake Maggiore, filled with visitors for a candle tree and lights on the boats.",
           "d": "2026-12-08",
-          "u": "https://lovemaggiore.eu/en/news/come-arrivare-al-lago-maggiore/",
-          "i": "https://lovemaggiore.eu/img/hero-2.jpg"
+          "u": "https://lovemaggiore.eu/en/news/laveno-si-accende-per-natale-folla-al-porto-tra-candele-e-barche-illum/",
+          "i": "https://lovemaggiore.eu/img/xp-caterina.jpg"
         },
         {
           "p": "loveforte",
-          "t": "Christmas in Pietrasanta: markets, concerts and children's shows over one weekend",
-          "s": "Pietrasanta is gearing up for a Christmas weekend with markets, music in the cathedral and shows for children.",
+          "t": "Forte dei Marmi hotels get a facelift, but New Year's Eve is quieter without the Capannina",
+          "s": "Hotels in Forte dei Marmi are being refreshed, yet New Year's Eve looks less lively. The absence of the Capannina is being felt.",
           "d": "2026-12-08",
-          "u": "https://loveforte.eu/en/news/natale-a-pietrasanta-un-weekend-tra-bancarelle-concerti-e-giochi-per-i/",
-          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
+          "u": "https://loveforte.eu/en/news/forte-dei-marmi-alberghi-rinnovati-ma-il-capodanno-resta-piu-sobrio-se/",
+          "i": "https://loveforte.eu/img/loc-forte.jpg"
         },
         {
           "p": "lovesanremo",
@@ -1453,11 +1453,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Getting to the Amalfi Coast: plane, train, bus and ferry",
-          "s": "Naples airport, the Salerno and Sorrento stations, buses on the SS163 and the ferries",
+          "t": "Christmas Pulls Into Ravello on a Train at the Giardini di Monsignore",
+          "s": "Santa's village is back at the Giardini di Monsignore in Ravello, with a festive programme aimed at families and children.",
           "d": "2026-12-08",
-          "u": "https://loveamalfi.eu/en/news/come-arrivare-in-costiera-amalfitana/",
-          "i": "https://loveamalfi.eu/img/hero-1.jpg"
+          "u": "https://loveamalfi.eu/en/news/a-ravello-il-natale-arriva-su-un-trenino-ai-giardini-di-monsignore/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovesalento",
@@ -1469,11 +1469,11 @@
         },
         {
           "p": "lovetaormina",
-          "t": "Christmas in Taormina 2026: \"Il Natale con la vista più bella\"",
-          "s": "From 29 November to 6 January 2027: the Dolce&Gabbana lights in Piazza IX Aprile, Santa’s House and the market in Piazza del Carmine",
+          "t": "Taormina in winter: the sea, snow on Etna and a centre without the crowds",
+          "s": "From November to March the climate stays mild and in a day you can go from the sea to the snow",
           "d": "2026-12-08",
-          "u": "https://lovetaormina.eu/en/news/natale-a-taormina-2026/",
-          "i": "https://lovetaormina.eu/img/art-natale.jpg"
+          "u": "https://lovetaormina.eu/en/news/taormina-in-inverno/",
+          "i": "https://lovetaormina.eu/img/xp-etna.jpg"
         },
         {
           "p": "lovesmeralda",
@@ -1485,27 +1485,27 @@
         },
         {
           "p": "lovecampiglio",
-          "t": "Pinzolo to Host Book Launch on the Local Cooperative's History",
-          "s": "On Friday 11 December at 8.30 pm, Pinzolo's Casa della Cultura presents a book about the town's Famiglia Cooperativa.",
+          "t": "Telemark World Cup comes to Pinzolo: slopes ready for the second race",
+          "s": "Pinzolo is set to host the second stage of the Telemark World Cup, with its slopes ready for the athletes.",
           "d": "2026-12-08",
-          "u": "https://lovecampiglio.eu/en/news/a-pinzolo-si-presenta-un-libro-sulla-storia-della-cooperativa/",
+          "u": "https://lovecampiglio.eu/en/news/il-telemark-mondiale-sbarca-a-pinzolo-pista-pronta-per-la-seconda-prov/",
           "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
         },
         {
           "p": "lovelivigno",
-          "t": "How to get to Livigno by car, train and bus",
-          "s": "The Foscagno Pass open all year, the Munt la Schera tunnel from Switzerland, the train to Tirano or Zernez and buses to the village.",
+          "t": "Skiing in Lombardy: Livigno Tops the List for Day Pass Prices",
+          "s": "A comparison of what a day on the slopes costs in Lombardy puts Livigno as the priciest resort. Maniva and Borno, in the Brescia area, are cheaper.",
           "d": "2026-12-08",
-          "u": "https://lovelivigno.eu/en/news/come-arrivare-a-livigno/",
-          "i": "https://lovelivigno.eu/img/art-arrivare.jpg"
+          "u": "https://lovelivigno.eu/en/news/sciare-in-lombardia-livigno-in-cima-alla-classifica-dei-prezzi-dello-s/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
         },
         {
           "p": "lovecervinia",
-          "t": "From Cervinia to Zermatt: on skis or by cable car",
-          "s": "With the international ski pass you ski both sides; without skis there is the Matterhorn Alpine Crossing, via the Klein Matterhorn at 3,821 metres.",
+          "t": "Boil your tap water for food use in Valtournenche",
+          "s": "Valtournenche has ordered residents to boil water used for food. Here is what it means for locals and visitors.",
           "d": "2026-12-08",
-          "u": "https://lovecervinia.eu/en/news/da-cervinia-a-zermatt/",
-          "i": "https://lovecervinia.eu/img/art-zermatt.jpg"
+          "u": "https://lovecervinia.eu/en/news/acqua-da-bollire-prima-dell-uso-in-cucina-a-valtournenche/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
         },
         {
           "p": "lovecomo",
@@ -1525,18 +1525,18 @@
         },
         {
           "p": "lovecortina",
-          "t": "Kralerland returns to Cortina: Christmas magic arrives for a second year",
-          "s": "Cortina is getting into the festive spirit with the second edition of Kralerland.",
+          "t": "Wellness and longevity: Valmont arrives at Rosapetra in Cortina",
+          "s": "The Valmont brand comes to Cortina d'Ampezzo, bringing the theme of longevity to Rosapetra.",
           "d": "2026-12-07",
-          "u": "https://lovecortina.eu/en/news/kralerland-torna-a-cortina-il-natale-ampezzano-riparte-con-la-seconda/",
+          "u": "https://lovecortina.eu/en/news/benessere-e-longevita-valmont-sceglie-il-rosapetra-di-cortina/",
           "i": "https://lovecortina.eu/img/loc-cortina.jpg"
         },
         {
           "p": "lovecourmayeur",
-          "t": "Meet Rhémy de Noël, Courmayeur's Father Christmas",
-          "s": "All December, Piazza Petigax becomes the village of Rhémy de Noël, Courmayeur's own Father Christmas, with installations, guided walks, a workshop and souvenir photos.",
+          "t": "Ski passes cost more this winter, and Courmayeur is no exception",
+          "s": "Skiing is getting pricier: ski pass prices are rising in several Alpine resorts, including Courmayeur, Bormio and Bardonecchia.",
           "d": "2026-12-07",
-          "u": "https://lovecourmayeur.eu/en/news/rhemy-de-noel-il-natale-dei-bambini-a-courmayeur/",
+          "u": "https://lovecourmayeur.eu/en/news/skipass-piu-cari-i-rincari-toccano-anche-courmayeur/",
           "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
         },
         {
@@ -1557,11 +1557,11 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "The Borromean Islands: how to visit them in a day",
-          "s": "Boats, tickets and the order of visit for Isola Bella, Isola dei Pescatori and Isola Madre",
+          "t": "Isole di Luce: Lake Maggiore lights up for winter",
+          "s": "The Isole di Luce show brings winter magic to Lake Maggiore. Here is what to know before planning your visit.",
           "d": "2026-12-08",
-          "u": "https://lovemaggiore.eu/en/news/isole-borromee-come-visitarle/",
-          "i": "https://lovemaggiore.eu/img/hero-4.jpg"
+          "u": "https://lovemaggiore.eu/en/news/isole-di-luce-l-inverno-del-lago-maggiore-si-accende/",
+          "i": "https://lovemaggiore.eu/img/hero-1.jpg"
         },
         {
           "p": "loveforte",
