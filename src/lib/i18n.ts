@@ -4,9 +4,9 @@ export const DEFAULT_LANG: Lang = 'it';
 
 /** Nomi delle sezioni nell'URL, per lingua */
 export const ROUTES = {
-  it: { esperienze: 'esperienze', notizie: 'notizie', eventi: 'eventi', mercati: 'mercati', localita: 'localita', bike: 'in-bici', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'diventa-partner', chi: 'chi-siamo', privacy: 'privacy', crediti: 'crediti' },
-  de: { esperienze: 'erlebnisse', notizie: 'news', eventi: 'veranstaltungen', mercati: 'wochenmaerkte', localita: 'orte', bike: 'mit-dem-rad', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'partner-werden', chi: 'ueber-uns', privacy: 'datenschutz', crediti: 'bildnachweise' },
-  en: { esperienze: 'experiences', notizie: 'news', eventi: 'events', mercati: 'markets', localita: 'places', bike: 'by-bike', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'become-a-partner', chi: 'about', privacy: 'privacy', crediti: 'credits' },
+  it: { esperienze: 'esperienze', notizie: 'notizie', eventi: 'eventi', mercati: 'mercati', localita: 'localita', bike: 'in-bici', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'diventa-partner', chi: 'chi-siamo', privacy: 'privacy', crediti: 'crediti', network: 'il-network' },
+  de: { esperienze: 'erlebnisse', notizie: 'news', eventi: 'veranstaltungen', mercati: 'wochenmaerkte', localita: 'orte', bike: 'mit-dem-rad', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'partner-werden', chi: 'ueber-uns', privacy: 'datenschutz', crediti: 'bildnachweise', network: 'netzwerk' },
+  en: { esperienze: 'experiences', notizie: 'news', eventi: 'events', mercati: 'markets', localita: 'places', bike: 'by-bike', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'become-a-partner', chi: 'about', privacy: 'privacy', crediti: 'credits', network: 'network' },
 } as const;
 export type Section = keyof (typeof ROUTES)['it'];
 
@@ -413,9 +413,9 @@ export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
     en: { t: "Portofino and the Tigullio: what to see", d: "Portofino, Santa Margherita Ligure, Camogli, San Fruttuoso and Rapallo: what to see in the Tigullio, with upcoming events." },
   },
   bike: {
-    it: { t: "Portofino in bici", d: "Percorsi in bici nel Tigullio." },
-    de: { t: "Portofino mit dem Rad", d: "Radrouten im Tigullio." },
-    en: { t: "Portofino by bike", d: "Bike routes in the Tigullio." },
+    it: { t: "Portofino e Tigullio in bici: percorsi, GPX e QR", d: "Rapallo-Portofino, Zoagli e Chiavari, Montallegro e il Passo della Ruta: percorsi in bici con tracciato, profilo e traccia GPX." },
+    de: { t: "Portofino und Tigullio mit dem Rad: Routen, GPX und QR", d: "Rapallo-Portofino, Zoagli und Chiavari, Montallegro und der Ruta-Pass: Radrouten mit Verlauf, Profil und GPX-Track." },
+    en: { t: "Portofino and the Tigullio by bike: routes, GPX and QR", d: "Rapallo to Portofino, Zoagli and Chiavari, Montallegro and the Ruta pass: bike routes with outline, profile and GPX track." },
   },
   partner: {
     it: { t: "Diventa partner di Loveportofino", d: "Hotel, ristoranti, noleggi barca e operatori del Tigullio: una scheda in tre lingue con link diretto alla vostra prenotazione, senza commissioni." },

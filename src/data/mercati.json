@@ -1,5 +1,5 @@
 {
- "_note": "Mercato di Santa Margherita da eventiesagre.it (scheda 2021-2023); Rotta di Natale da siviaggia.it e mentelocale.it, raccolti l'8 dicembre 2026. Mercati di Rapallo e Camogli da verificare con i Comuni.",
+ "_note": "Mercato di Santa Margherita da eventiesagre.it (scheda 2021-2023); Rotta di Natale da siviaggia.it e mentelocale.it, raccolti l'8 dicembre 2026. Mercati di Rapallo e Camogli da verificare con i Comuni. Aggiunti l’8/12/2026: giorni dalla guida Portofino Coast estate 2025 (Comune di Zoagli) ed eventiesagre.it; luoghi e orari da verificare con i Comuni.",
  "updated": "2026-12-08",
  "page": {
   "brand": "Loveportofino",
@@ -46,6 +46,66 @@
    "weeks": null,
    "season": null,
    "hours": "8-13"
+  },
+  {
+   "day": 4,
+   "town": "Rapallo",
+   "where": "Centro",
+   "sponda": "rapallo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 3,
+   "town": "Camogli",
+   "where": "Centro",
+   "sponda": "camogli",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 5,
+   "town": "Chiavari",
+   "where": "Centro",
+   "sponda": "rapallo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 2,
+   "town": "Zoagli",
+   "where": "Centro",
+   "sponda": "rapallo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 4,
+   "town": "Lavagna",
+   "where": "Centro",
+   "sponda": "rapallo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 6,
+   "town": "Sestri Levante",
+   "where": "Centro",
+   "sponda": "rapallo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
   }
  ]
 }
