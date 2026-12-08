@@ -1,0 +1,98 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Portofino",
+   "img": "/img/hero-1.jpg",
+   "cat": "barca",
+   "place": "Portofino",
+   "t": {
+    "it": "Portofino, tour e attività",
+    "de": "Portofino, Touren und Aktivitäten",
+    "en": "Portofino, tours and activities"
+   },
+   "s": {
+    "it": "Gite in barca, snorkeling e degustazioni",
+    "de": "Bootsausflüge, Schnorcheln und Verkostungen",
+    "en": "Boat trips, snorkelling and tastings"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "de": "1-8 Stunden",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Cinque Terre",
+   "img": "/img/gyg-cinqueterre.jpg",
+   "cat": "barca",
+   "place": "Cinque Terre",
+   "t": {
+    "it": "Le Cinque Terre",
+    "de": "Die Cinque Terre",
+    "en": "The Cinque Terre"
+   },
+   "s": {
+    "it": "In barca o in treno dal Tigullio",
+    "de": "Mit Boot oder Bahn vom Tigullio",
+    "en": "By boat or train from the Tigullio"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day"
+   }
+  },
+  {
+   "q": "Genoa",
+   "img": "/img/gyg-genova.jpg",
+   "cat": "cultura",
+   "place": "Genova",
+   "t": {
+    "it": "Genova e il suo Acquario",
+    "de": "Genua und sein Aquarium",
+    "en": "Genoa and its Aquarium"
+   },
+   "s": {
+    "it": "Centro storico, palazzi dei Rolli e Porto Antico",
+    "de": "Altstadt, Rolli-Paläste und Alter Hafen",
+    "en": "Old town, Rolli palaces and the Old Port"
+   },
+   "dur": {
+    "it": "2-8 ore",
+    "de": "2-8 Stunden",
+    "en": "2-8 hours"
+   }
+  },
+  {
+   "q": "Portovenere",
+   "img": "/img/gyg-portovenere.jpg",
+   "cat": "barca",
+   "place": "Portovenere",
+   "t": {
+    "it": "Portovenere e le isole",
+    "de": "Portovenere und die Inseln",
+    "en": "Portovenere and the islands"
+   },
+   "s": {
+    "it": "Gite in barca nel Golfo dei Poeti",
+    "de": "Bootsausflüge im Golf der Dichter",
+    "en": "Boat trips in the Gulf of Poets"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day"
+   }
+  }
+ ],
+ "places": {
+  "portofino": "Portofino",
+  "santa-margherita-ligure": "Santa Margherita Ligure",
+  "camogli": "Camogli",
+  "san-fruttuoso": "San Fruttuoso",
+  "rapallo": "Rapallo"
+ }
+}

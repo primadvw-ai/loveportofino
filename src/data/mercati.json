@@ -1,0 +1,51 @@
+{
+ "_note": "Mercato di Santa Margherita da eventiesagre.it (scheda 2021-2023); Rotta di Natale da siviaggia.it e mentelocale.it, raccolti l'8 dicembre 2026. Mercati di Rapallo e Camogli da verificare con i Comuni.",
+ "updated": "2026-12-08",
+ "page": {
+  "brand": "Loveportofino",
+  "email": "info@loveportofino.eu",
+  "title": {
+   "it": "Mercati nel Tigullio.",
+   "de": "Märkte im Tigullio.",
+   "en": "Markets in the Tigullio."
+  },
+  "intro": {
+   "it": "Il mercato del venerdì a Santa Margherita Ligure e gli appuntamenti di Natale tra Portofino, Rapallo e Zoagli.",
+   "de": "Der Freitagsmarkt in Santa Margherita Ligure und die Weihnachtstermine zwischen Portofino, Rapallo und Zoagli.",
+   "en": "The Friday market in Santa Margherita Ligure and the Christmas events between Portofino, Rapallo and Zoagli."
+  },
+  "weeklyLater": {
+   "it": "I mercati di Rapallo e Camogli arrivano qui a breve, verificati con i Comuni.",
+   "de": "Die Märkte von Rapallo und Camogli folgen in Kürze, geprüft bei den Gemeinden.",
+   "en": "Markets in Rapallo and Camogli are coming here soon, checked with the town councils."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Rotta di Natale",
+   "town": "Portofino",
+   "where": "Portofino, Santa Margherita, Rapallo e Zoagli",
+   "sponda": "portofino",
+   "from": "2026-12-06",
+   "to": "2026-12-20",
+   "text": {
+    "it": "Quattro Comuni del Tigullio uniti in un percorso per famiglie: il Passaporto di Natale si ritira dal 6 all’8 dicembre e si timbra a ogni tappa, dalla Casa dell’Elfo a Villa Durazzo alla Torre Saracena di Zoagli. Festa finale il 20 dicembre a Zoagli.",
+    "de": "Vier Gemeinden des Tigullio mit einem Weg für Familien: Den Weihnachtspass gibt es vom 6. bis 8. Dezember, an jeder Station gibt es einen Stempel, vom Elfenhaus in der Villa Durazzo bis zum Sarazenenturm in Zoagli. Abschlussfest am 20. Dezember in Zoagli.",
+    "en": "Four Tigullio towns joined in a family trail: pick up the Christmas Passport from 6 to 8 December and collect a stamp at every stop, from the Elf House at Villa Durazzo to the Saracen Tower in Zoagli. Final party on 20 December in Zoagli."
+   },
+   "url": "https://siviaggia.it/notizie/natale-tigullio-liguria-2026/609883/"
+  }
+ ],
+ "markets": [
+  {
+   "day": 5,
+   "town": "Santa Margherita Ligure",
+   "where": "Corso Giacomo Matteotti",
+   "sponda": "santa",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  }
+ ]
+}

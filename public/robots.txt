@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://loveportofino.eu/sitemap-index.xml
