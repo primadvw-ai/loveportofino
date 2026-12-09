@@ -11,9 +11,9 @@ const T = t(lang);
 const L = (o: Record<Lang, string>) => o[lang];
 const jsonld = crumbs([{ name: 'Loveportofino', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
 const intro = L({
-  it: `${routes.length} percorsi nel golfo: la strada a mare da Rapallo a Portofino, l’Aurelia verso Zoagli e Chiavari, la salita a Montallegro e il Passo della Ruta. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
-  de: `${routes.length} Routen im Golf: die Küstenstraße von Rapallo nach Portofino, die Aurelia nach Zoagli und Chiavari, der Anstieg nach Montallegro und der Ruta-Pass. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
-  en: `${routes.length} routes around the gulf: the coast road from Rapallo to Portofino, the Aurelia to Zoagli and Chiavari, the climb to Montallegro and the Ruta pass. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
+  it: `${routes.length} percorsi tra il golfo del Tigullio e l’entroterra: la strada a mare per Portofino, Zoagli e Chiavari, Lavagna e Sestri Levante, Moneglia, Montallegro, il Passo della Ruta e la Val Fontanabuona. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
+  de: `${routes.length} Routen zwischen dem Golf von Tigullio und dem Hinterland: die Küstenstraße nach Portofino, Zoagli und Chiavari, Lavagna und Sestri Levante, Moneglia, Montallegro, der Ruta-Pass und das Val Fontanabuona. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
+  en: `${routes.length} routes between the Gulf of Tigullio and the hinterland: the coast road to Portofino, Zoagli and Chiavari, Lavagna and Sestri Levante, Moneglia, Montallegro, the Ruta pass and the Val Fontanabuona. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
 });
 const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', de: 'einfach', en: 'one way' }) : ''}`;
 ---

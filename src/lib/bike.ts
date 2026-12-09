@@ -30,6 +30,9 @@ export const NOTES: Record<string, Record<Lang, string>> = {
   chiavari: {"it": "Strada statale con traffico. Sola andata; rientro in treno.", "de": "Staatsstraße mit Verkehr. Einfache Strecke; Rückfahrt mit der Bahn.", "en": "A main road with traffic. One way; back by train."},
   montallegro: {"it": "Pendenze molto impegnative. Per ciclisti allenati o in e-bike; in alternativa c’è la funivia.", "de": "Sehr anspruchsvolle Steigungen. Für Trainierte oder mit E-Bike; alternativ gibt es die Seilbahn.", "en": "Very demanding gradients. For fit riders or e-bikes; there is also a cable car."},
   ruta: {"it": "Salita costante su strade secondarie. Sola andata.", "de": "Gleichmäßiger Anstieg auf Nebenstraßen. Einfache Strecke.", "en": "A steady climb on minor roads. One way."},
+  sestri: {"it": "Tutto in piano, in parte su lungomare. Sola andata.", "de": "Ganz flach, teils auf der Promenade. Einfache Strecke.", "en": "Entirely flat, partly on the seafront. One way."},
+  moneglia: {"it": "Salita di circa 300 metri. Il tracciato evita le gallerie a senso alternato sulla costa. Sola andata.", "de": "Anstieg von etwa 300 Metern. Die Route meidet die einspurigen Ampeltunnel an der Küste. Einfache Strecke.", "en": "A climb of about 300 metres. The route avoids the single-lane tunnels on the coast. One way."},
+  fontanabuona: {"it": "Falsopiano costante su strada provinciale con traffico nelle ore di punta. Sola andata.", "de": "Stetig leicht ansteigend auf der Provinzstraße, mit Verkehr zu Stoßzeiten. Einfache Strecke.", "en": "A gentle, steady incline on a provincial road with rush-hour traffic. One way."},
 };
 
 export const fmtKm = (km: number, lang: Lang) => (lang === 'en' ? String(km) : String(km).replace('.', ','));
