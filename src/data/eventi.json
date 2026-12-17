@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:02:58.586Z",
+ "updated": "2026-12-17T20:32:53.370Z",
  "events": [
   {
    "id": "rotta-di-natale-passaporto-dei-bambini-nei-quattro-comuni-2026-12-06",
@@ -39,6 +39,19 @@
    "url": "https://siviaggia.it/notizie/natale-tigullio-liguria-2026/609883/",
    "sourceName": "SiViaggia",
    "source": "redazione"
+  },
+  {
+   "id": "christmas-house-appuntamenti-gratuiti-per-bambini-2026-12-19",
+   "category": "famiglie",
+   "title": "Christmas House, appuntamenti gratuiti per bambini",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "town": "Rapallo",
+   "place": "",
+   "sponda": "rapallo",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGlGNFd1WjlmSk12aEsweENfS25mNFVwb0ZoWE4tTGMzY0JaZU5qdlE2eURiU2c1VVdRaW5scDZwd2xISjFzcEFMVndqLVpiNGxCZzJ0S0JRRjRQdWZtLTNYLVlwNFBycTB2N1I5WGdWM2U3QmJJbldSV3BWVHVjbHd1bE1EY212TEJDS1FaQWJMX00?oc=5",
+   "source": "notizie",
+   "sourceName": "101giteinliguria.it"
   },
   {
    "id": "la-casa-di-babbo-natale-nella-torre-saracena-2026-12-19",
