@@ -1205,6 +1205,24 @@
    "title": "Pallanuoto F/ Rapallo, splendida medaglia d’argento al Campionato Nazionale Allieve",
    "day": "2026-12-19",
    "slug": "rapallo-sul-podio-nazionale-argento-per-la-pallanuoto-femminile"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUF0WjJsWndnT3JLdUlWMk1kOFJ1RzBwUmJFYlVWc1NLVHV6TTNtOW5SRU1JWW1jRHg5aTRReHd1V0dHWDdCM2U0VFI5OWJDMVVYc3F3UmtBd0k1SDhtYlJ2YzZMczZPblVad2Y5bFMwZHpRcGNyUVlyMlQ4aUIxWW1oZGxFdkw0ZFkyaEV4eFMtUEk?oc=5",
+   "title": "Ristrutturato da pochi mesi, piove nel palasport di Santa Margherita",
+   "day": "2026-12-20",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3Rm5XRGVOcEtYLXpBTE5FWGZac0l2UGtzWnZ6bXdOTGlwbGlaU2FaS2xuWF9fdkZlTkdlLWFGUVhGc3J6Wi13eVFUNWRYdw?oc=5",
+   "title": "Camogli: tonnarella, \"Le Mani del Mare\" per farla rinascere",
+   "day": "2026-12-20",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVU1oRFJERUk1U0xNR09RS19JX3ZpZWhmU0RXTGdVamRrNFNRRTFoZXpQM203ZHh6S29oZkNEdXMxanI2MDZJOXpTRVZxVGVUcDl4M2d6UDRYNGp1TWswLXJKZHhqZjJxcDJ2ZkZNMGM5cEtiNXFWdEp1LVRSZEFSTkNJTmF3NVRGNUZpMUhLREU1RzhKQjAwUDQ0S0ppeGlNMXBfUVgxNlVnVUJLeUdxejZjb3RhM0FoSzJlaTVzR3o3YmRBYTNocw?oc=5",
+   "title": "Gonfiabili, staffette e balletti del sincro: lunedì la festa di Natale della Rapallo Nuoto",
+   "day": "2026-12-20",
+   "failed": true
   }
  ],
  "events": [
@@ -1218,17 +1236,6 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGlGNFd1WjlmSk12aEsweENfS25mNFVwb0ZoWE4tTGMzY0JaZU5qdlE2eURiU2c1VVdRaW5scDZwd2xISjFzcEFMVndqLVpiNGxCZzJ0S0JRRjRQdWZtLTNYLVlwNFBycTB2N1I5WGdWM2U3QmJJbldSV3BWVHVjbHd1bE1EY212TEJDS1FaQWJMX00?oc=5",
    "source": "notizie",
    "sourceName": "101giteinliguria.it"
-  },
-  {
-   "title": "Concerto di Natale della Banda",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "town": "Camogli",
-   "place": "",
-   "sponda": "camogli",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVAyRFc3WGhGMDcyLWEzTkxFU0dfV2FXLTN2c0hZdURqMWRGUGlMQ1NlSnhnX3dsZVZ0MnpqT3ZWTlZPUmI0d2U4MTBja00td2l6XzQ1WmtfVWYwSFBEbFFXSVNqRkhyajFyUWlNM3pETFBQYjhBeGIyRVBZcGZFNllJdlpZYzNqblpzM2g0bDJwMmsyY3o3VlkyRGE?oc=5",
-   "source": "notizie",
-   "sourceName": "LevanteNews"
   }
  ],
  "evSeen": [
@@ -1357,6 +1364,10 @@
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEZtVlpNUmVGN3NNSjNhVk9qQ1lkLS13SVZQTlFiQTVBZjVXb0hZM0FWeWZxQlZ0YmR2NjlnOUZOOHNCRU45X2ptNFNrcDJwNnZPR3doNDF0YUhoc2xQcmw1M2F0QVlhbFdpaFJFNDV5NldWdHdBaXp5MzhOVlhHNWxVdnZlRDRYYy04bFhuR2hDelJ1MEJrX1llcXc0Nmk1MF8ybjl2Mk0xbzNFZXN4ZQ?oc=5",
   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaHRZaEpROTJSbmYyVHgyM2t6Y1V6aEtBbWtSQXh3VWJQQV9nOFJKNEtxeWo0R3F4b2pkdGUzMTk2Ym1CR2xZNWNiQU1WNEFBdlgxaDhaeVE5SFluM1Vaa1p5d0lPWG54R3oxeXIzb1QxT29pTnpsYUJLS2R2RUFVaW1QQi1Vc25PVF8yczk0VVNBSEZWWU5WcmZvbGZHV0R1WWsyM0dWaFgwWk5WV0JJNjJKYzlQb1NUbU52a0Y5R1ZZUHVKTnFjSEVtYkRZenF5dnhvbFY3N092bXJ6LVB2QmpweG5Rd05iYnFSbQ?oc=5",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkpsaVduVmswWkJSLXlIdC1DMHlwQmI0TmQwNmxIazQ0YVlKM3dLZ1Q5dDAtOWdpdGRJS1NaNnNoZ0dTRGxIdUFXSXZIWWEzYUFsTlVRelFsckNsODJlaGwwcHB1RFZVR2M1VXYxSURKeFRHUkRuTWc1blZFUUxaRWxHelZnMlg2dGR0Y0R1TU82S2kzTENEaC0xc0hiazJSQ0hvM1BUVGtSTjVSZERxbkNSWUxpcUlrZEpybA?oc=5",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUZLQkNwNjRfVmRsM2psakpBQjUtQjJYLWZPWWRNaU9ZT3dld0FQbW9mZjV5REdtZGllclV2NTFybzVNQnE5SXZxLW9UaldvUmxGZHMxSW9SWWQwb0N1RjFzb1RWZ2JhSEktLUV2Z2hIQkJJTmEtbFg3blRQUC1QSTdQNUZCUEFTa3JNVmI3UlNOZkFRTTVXSTgxS3pmMjQ2eGJPRExHdGgzNkN5R1V2TkpPYy1kcU55eTdB?oc=5"
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUZLQkNwNjRfVmRsM2psakpBQjUtQjJYLWZPWWRNaU9ZT3dld0FQbW9mZjV5REdtZGllclV2NTFybzVNQnE5SXZxLW9UaldvUmxGZHMxSW9SWWQwb0N1RjFzb1RWZ2JhSEktLUV2Z2hIQkJJTmEtbFg3blRQUC1QSTdQNUZCUEFTa3JNVmI3UlNOZkFRTTVXSTgxS3pmMjQ2eGJPRExHdGgzNkN5R1V2TkpPYy1kcU55eTdB?oc=5",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUF0WjJsWndnT3JLdUlWMk1kOFJ1RzBwUmJFYlVWc1NLVHV6TTNtOW5SRU1JWW1jRHg5aTRReHd1V0dHWDdCM2U0VFI5OWJDMVVYc3F3UmtBd0k1SDhtYlJ2YzZMczZPblVad2Y5bFMwZHpRcGNyUVlyMlQ4aUIxWW1oZGxFdkw0ZFkyaEV4eFMtUEk?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVU1oRFJERUk1U0xNR09RS19JX3ZpZWhmU0RXTGdVamRrNFNRRTFoZXpQM203ZHh6S29oZkNEdXMxanI2MDZJOXpTRVZxVGVUcDl4M2d6UDRYNGp1TWswLXJKZHhqZjJxcDJ2ZkZNMGM5cEtiNXFWdEp1LVRSZEFSTkNJTmF3NVRGNUZpMUhLREU1RzhKQjAwUDQ0S0ppeGlNMXBfUVgxNlVnVUJLeUdxejZjb3RhM0FoSzJlaTVzR3o3YmRBYTNocw?oc=5",
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3Rm5XRGVOcEtYLXpBTE5FWGZac0l2UGtzWnZ6bXdOTGlwbGlaU2FaS2xuWF9fdkZlTkdlLWFGUVhGc3J6Wi13eVFUNWRYdw?oc=5",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMjZCQkx4dWlhTTFuYlMtcV9aZWNyQWtrVVZwcUxqNlBOTzJhRTgzVllvanlsWFpZa0pmUU83MnBqWnNiN3VDN050MTViNjJMWXdkSDJrYVp6NlZkeWVyb1EyeFY1QV9vcjV0d3dub1NsVjg0YnQwZFZqU0RnU0Z4cGFoTXh1a1FBVnV2TGRRUUVwU2FVZ08xbjRPREFEWmFNQ2QzMDA4TW44Zw?oc=5"
  ]
 }
