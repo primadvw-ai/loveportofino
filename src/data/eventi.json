@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:28:57.720Z",
+ "updated": "2026-12-20T20:00:19.584Z",
  "events": [
   {
    "id": "rotta-di-natale-passaporto-dei-bambini-nei-quattro-comuni-2026-12-06",
@@ -39,6 +39,19 @@
    "url": "https://www.mentelocale.it/genova/147720-rotta-di-natale-quattro-comuni-del-tigullio-uniti-tra-eventi-e-un-passaporto-speciale.htm",
    "sourceName": "Mentelocale",
    "source": "redazione"
+  },
+  {
+   "id": "nevicata-in-piazzetta-2026-12-26",
+   "category": "altro",
+   "title": "Nevicata in Piazzetta",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Portofino",
+   "place": "Piazzetta, ore 17",
+   "sponda": "portofino",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTZWTFBXckxYcEthbGctb0xsZ2VEUWxOcnhCYU40SU5lOHowMkJOMWhVTGIzSkNZRlBXTHliSGZENWEyZlk3c3ROaERLdFI2NnFjWEtpc3VKSXZzSFBEXzkzZFhuMmJENHZtRnBmMEl6aGhoMW5SRmZqRWRMLWc1NDhQUUpya0ZjaEQ0bGpOcXRSTHdtNDJfYmFYWmxFZTJNajg1WXVrUU5HbjRHeWc?oc=5",
+   "source": "notizie",
+   "sourceName": "LevanteNews"
   }
  ]
 }
