@@ -1277,20 +1277,15 @@
    "title": "Portofino: previsioni del tempo, nevicata in Piazzetta sabato 26 alle 17",
    "day": "2026-12-20",
    "slug": "neve-sulla-piazzetta-di-portofino-appuntamento-sabato-26-alle-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWFhmREE0Z3NrRkpFSkNsaTJ6TkkwaWYyWWxid01ObGlMUjJ4dGF2bkZMUEtCR1YwWGFuUnRjaHQ0blR2WWx5enF2TkhsZl9rMmlDVjFBQWhzU002UGNUM3pvYXN0cl9mUzdjeGtyNnFMRDFWZ2FSRmM5M1NvX0dDZTVMS2FOclRIUjlrTUlCYw?oc=5",
+   "title": "Scivola nel torrente e annega alla foce. L’agonia del daino commuove Rapallo",
+   "day": "2026-12-21",
+   "skipped": true
   }
  ],
  "events": [
-  {
-   "title": "Christmas House, appuntamenti gratuiti per bambini",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "town": "Rapallo",
-   "place": "",
-   "sponda": "rapallo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGlGNFd1WjlmSk12aEsweENfS25mNFVwb0ZoWE4tTGMzY0JaZU5qdlE2eURiU2c1VVdRaW5scDZwd2xISjFzcEFMVndqLVpiNGxCZzJ0S0JRRjRQdWZtLTNYLVlwNFBycTB2N1I5WGdWM2U3QmJJbldSV3BWVHVjbHd1bE1EY212TEJDS1FaQWJMX00?oc=5",
-   "source": "notizie",
-   "sourceName": "101giteinliguria.it"
-  },
   {
    "title": "Nevicata in Piazzetta",
    "start": "2026-12-26",
@@ -1445,6 +1440,7 @@
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBbFJvWDVXSWhpNnkxQTBRODM1MW1neXcxYV93WnY1REdXbkJRY2l5MHRIdzNOSVFreE9QZTdIbExZVFhoZ1M0VDBMeHMwUQ?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTZWTFBXckxYcEthbGctb0xsZ2VEUWxOcnhCYU40SU5lOHowMkJOMWhVTGIzSkNZRlBXTHliSGZENWEyZlk3c3ROaERLdFI2NnFjWEtpc3VKSXZzSFBEXzkzZFhuMmJENHZtRnBmMEl6aGhoMW5SRmZqRWRMLWc1NDhQUUpya0ZjaEQ0bGpOcXRSTHdtNDJfYmFYWmxFZTJNajg1WXVrUU5HbjRHeWc?oc=5",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT1o4V1BHVzNtM3NzUFNVeWRUeFEyR3BMZzdJWnM0OWU1RmR4VnVuV0R4Y2w0Z2xsT0g4Qy1jaEI2cDd0S0FaZnhYOWhpOWt3VnM5WERpSmp1WDNYZjlOaWJyaTdoMV9NbjZzN3ljYTdTWTFTRi1VUXFleFhWbkEtOS1PUlVuTUZlX19nb09hM3lVNEFVOFpyTjR5aWVlcWJIclVkNFQtWmNMbzNwMWlSVXk1MmRZVGdzaDlKUGY3ei1sZ9IBxwFBVV95cUxNOFZ3UzdHNmJJVE0yN19VaDBwNEF1WHB4OWdZLUtPcUpGM21sdDZwWGlKbXlMRnJ0NXZUcjVpUTdoUXZZZWs5ajQ1UHJpcU5vYnk3dGlOOUxQRVp2R3R6cWNlYUhkaEVXZElSenh1SS1XQXpQT1VJbWNNamlYZm9mODJkazdZN2NHcGl2WENUeDB5LU1mWlhZSk5OcE41bVpQLWtwN0ZSd0J1R3JZWWUzcFhqN1hQVWJHSGFNbG4wdW9ialJQMXFv?oc=5",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXJvN2lfbzlFb2tYdWVoX2RBeTRVQW56V25UdXJqRFViUW9Zc0FxMWRhOXJMTTY3QUNPM3ZkVWNZbFkyTnJXTWdGQVN4a1Z0b0JoWm5vX09QTUQ4VXhvcDN2UUtDd3hzUS1ZbWJITFlPd25kaFJ1bFJDMTYxSzlyWml0dE83LUozdWhfa01JbTZjYmJtZjZjREJyR08wcTVlRkVydg?oc=5"
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXJvN2lfbzlFb2tYdWVoX2RBeTRVQW56V25UdXJqRFViUW9Zc0FxMWRhOXJMTTY3QUNPM3ZkVWNZbFkyTnJXTWdGQVN4a1Z0b0JoWm5vX09QTUQ4VXhvcDN2UUtDd3hzUS1ZbWJITFlPd25kaFJ1bFJDMTYxSzlyWml0dE83LUozdWhfa01JbTZjYmJtZjZjREJyR08wcTVlRkVydg?oc=5",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWFhmREE0Z3NrRkpFSkNsaTJ6TkkwaWYyWWxid01ObGlMUjJ4dGF2bkZMUEtCR1YwWGFuUnRjaHQ0blR2WWx5enF2TkhsZl9rMmlDVjFBQWhzU002UGNUM3pvYXN0cl9mUzdjeGtyNnFMRDFWZ2FSRmM5M1NvX0dDZTVMS2FOclRIUjlrTUlCYw?oc=5"
  ]
 }

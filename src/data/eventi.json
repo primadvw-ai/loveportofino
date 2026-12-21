@@ -1,45 +1,6 @@
 {
- "updated": "2026-12-20T20:00:19.584Z",
+ "updated": "2026-12-21T05:28:35.926Z",
  "events": [
-  {
-   "id": "rotta-di-natale-passaporto-dei-bambini-nei-quattro-comuni-2026-12-06",
-   "category": "famiglie",
-   "title": "Rotta di Natale: passaporto dei bambini nei quattro Comuni",
-   "start": "2026-12-06",
-   "end": "2026-12-20",
-   "town": "Portofino",
-   "place": "Portofino, Santa Margherita, Rapallo e Zoagli",
-   "sponda": "portofino",
-   "url": "https://siviaggia.it/notizie/natale-tigullio-liguria-2026/609883/",
-   "sourceName": "SiViaggia",
-   "source": "redazione"
-  },
-  {
-   "id": "christmas-house-appuntamenti-gratuiti-per-bambini-2026-12-19",
-   "category": "famiglie",
-   "title": "Christmas House, appuntamenti gratuiti per bambini",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "town": "Rapallo",
-   "place": "",
-   "sponda": "rapallo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGlGNFd1WjlmSk12aEsweENfS25mNFVwb0ZoWE4tTGMzY0JaZU5qdlE2eURiU2c1VVdRaW5scDZwd2xISjFzcEFMVndqLVpiNGxCZzJ0S0JRRjRQdWZtLTNYLVlwNFBycTB2N1I5WGdWM2U3QmJJbldSV3BWVHVjbHd1bE1EY212TEJDS1FaQWJMX00?oc=5",
-   "source": "notizie",
-   "sourceName": "101giteinliguria.it"
-  },
-  {
-   "id": "rotta-di-natale-festa-finale-e-premiazione-dei-bambini-2026-12-20",
-   "category": "famiglie",
-   "title": "Rotta di Natale: festa finale e premiazione dei bambini",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "town": "Zoagli",
-   "place": "Zoagli",
-   "sponda": "rapallo",
-   "url": "https://www.mentelocale.it/genova/147720-rotta-di-natale-quattro-comuni-del-tigullio-uniti-tra-eventi-e-un-passaporto-speciale.htm",
-   "sourceName": "Mentelocale",
-   "source": "redazione"
-  },
   {
    "id": "nevicata-in-piazzetta-2026-12-26",
    "category": "altro",
