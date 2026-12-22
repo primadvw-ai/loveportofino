@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-22T15:50:33.742Z",
+ "updated": "2026-12-22T21:26:10.127Z",
  "events": [
+  {
+   "id": "note-di-natale-a-rapallo-2026-12-23",
+   "category": "cultura",
+   "title": "Note di Natale a Rapallo",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "town": "Rapallo",
+   "place": "Chiosco della Musica",
+   "sponda": "rapallo",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OV0czbktQUmlWZmQ4a1RyTnZxeVQ0dXgtbmo0Y2xwNzY1N1hCOUF6U19DTGtYWW5IXzFfOXBIbUUydC1KaUZLN3haSnZ0M0k1b1FLUTA0NWdtT1hVRFp5QkxlRUwxaFNreXhVc1dEYzhwSFFwWXVHMFNzQ3E?oc=5",
+   "source": "notizie",
+   "sourceName": "101giteinliguria.it"
+  },
   {
    "id": "magico-natale-ultimo-giorno-con-babbo-natale-2026-12-24",
    "category": "famiglie",
