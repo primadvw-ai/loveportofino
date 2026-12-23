@@ -81,6 +81,61 @@
      "sponda": "rapallo",
      "url": "https://www.mentelocale.it/genova/147720-rotta-di-natale-quattro-comuni-del-tigullio-uniti-tra-eventi-e-un-passaporto-speciale.htm",
      "sourceName": "Mentelocale"
+    },
+    {
+     "title": "Concerto strumentale con Renato Procopio e Silvia Schiaffino",
+     "category": "cultura",
+     "start": "2026-12-27",
+     "end": "2026-12-27",
+     "town": "Rapallo",
+     "place": "Chiesa di San Pietro",
+     "sponda": "rapallo",
+     "url": "https://iltaccodibacco.it/santa-margherita-ligure/",
+     "sourceName": "Il Tacco di Bacco"
+    },
+    {
+     "title": "Concerto di Capodanno con l'Orchestra di Rapallo Jean Sibelius",
+     "category": "cultura",
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "town": "Rapallo",
+     "place": "",
+     "sponda": "rapallo",
+     "url": "https://iltaccodibacco.it/santa-margherita-ligure/",
+     "sourceName": "Il Tacco di Bacco"
+    },
+    {
+     "title": "Portofino Run 10 km e CorriSanta Family Run",
+     "category": "sport",
+     "start": "2027-01-30",
+     "end": "2027-01-30",
+     "town": "Santa Margherita Ligure",
+     "place": "Piazza Vittorio Veneto",
+     "sponda": "santa",
+     "url": "https://www.finishers.com/en/event/portofino-marathon",
+     "sourceName": "Finishers"
+    },
+    {
+     "title": "Portofino Marathon e Mezza Maratona delle Due Perle",
+     "category": "sport",
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "town": "Santa Margherita Ligure",
+     "place": "Partenza da Rapallo e Santa Margherita, giro di boa in piazzetta a Portofino",
+     "sponda": "santa",
+     "url": "https://www.finishers.com/en/event/portofino-marathon",
+     "sourceName": "Finishers"
+    },
+    {
+     "title": "Concerto di Pasqua con orchestra e formazioni corali",
+     "category": "cultura",
+     "start": "2027-03-29",
+     "end": "2027-03-29",
+     "town": "Rapallo",
+     "place": "Basilica dei Santi Gervasio e Protasio",
+     "sponda": "rapallo",
+     "url": "https://iltaccodibacco.it/santa-margherita-ligure/",
+     "sourceName": "Il Tacco di Bacco"
     }
    ]
   },
