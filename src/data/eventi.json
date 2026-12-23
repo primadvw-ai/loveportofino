@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:54:31.249Z",
+ "updated": "2026-12-23T15:45:44.999Z",
  "events": [
   {
    "id": "note-di-natale-a-rapallo-2026-12-23",
@@ -39,6 +39,71 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTZWTFBXckxYcEthbGctb0xsZ2VEUWxOcnhCYU40SU5lOHowMkJOMWhVTGIzSkNZRlBXTHliSGZENWEyZlk3c3ROaERLdFI2NnFjWEtpc3VKSXZzSFBEXzkzZFhuMmJENHZtRnBmMEl6aGhoMW5SRmZqRWRMLWc1NDhQUUpya0ZjaEQ0bGpOcXRSTHdtNDJfYmFYWmxFZTJNajg1WXVrUU5HbjRHeWc?oc=5",
    "source": "notizie",
    "sourceName": "LevanteNews"
+  },
+  {
+   "id": "concerto-strumentale-con-renato-procopio-e-silvia-schiaffino-2026-12-27",
+   "category": "cultura",
+   "title": "Concerto strumentale con Renato Procopio e Silvia Schiaffino",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Rapallo",
+   "place": "Chiesa di San Pietro",
+   "sponda": "rapallo",
+   "url": "https://iltaccodibacco.it/santa-margherita-ligure/",
+   "sourceName": "Il Tacco di Bacco",
+   "source": "redazione"
+  },
+  {
+   "id": "concerto-di-capodanno-con-l-orchestra-di-rapallo-jean-sibelius-2027-01-01",
+   "category": "cultura",
+   "title": "Concerto di Capodanno con l'Orchestra di Rapallo Jean Sibelius",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Rapallo",
+   "place": "",
+   "sponda": "rapallo",
+   "url": "https://iltaccodibacco.it/santa-margherita-ligure/",
+   "sourceName": "Il Tacco di Bacco",
+   "source": "redazione"
+  },
+  {
+   "id": "portofino-run-10-km-e-corrisanta-family-run-2027-01-30",
+   "category": "sport",
+   "title": "Portofino Run 10 km e CorriSanta Family Run",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "town": "Santa Margherita Ligure",
+   "place": "Piazza Vittorio Veneto",
+   "sponda": "santa",
+   "url": "https://www.finishers.com/en/event/portofino-marathon",
+   "sourceName": "Finishers",
+   "source": "redazione"
+  },
+  {
+   "id": "portofino-marathon-e-mezza-maratona-delle-due-perle-2027-01-31",
+   "category": "sport",
+   "title": "Portofino Marathon e Mezza Maratona delle Due Perle",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "town": "Santa Margherita Ligure",
+   "place": "Partenza da Rapallo e Santa Margherita, giro di boa in piazzetta a Portofino",
+   "sponda": "santa",
+   "url": "https://www.finishers.com/en/event/portofino-marathon",
+   "sourceName": "Finishers",
+   "source": "redazione"
+  },
+  {
+   "id": "concerto-di-pasqua-con-orchestra-e-formazioni-corali-2027-03-29",
+   "category": "cultura",
+   "title": "Concerto di Pasqua con orchestra e formazioni corali",
+   "start": "2027-03-29",
+   "end": "2027-03-29",
+   "town": "Rapallo",
+   "place": "Basilica dei Santi Gervasio e Protasio",
+   "sponda": "rapallo",
+   "url": "https://iltaccodibacco.it/santa-margherita-ligure/",
+   "sourceName": "Il Tacco di Bacco",
+   "source": "redazione"
   }
  ]
 }
