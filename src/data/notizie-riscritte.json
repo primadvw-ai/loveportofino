@@ -1547,6 +1547,24 @@
    "title": "La mini metro di Portofino: due tunnel per collegare i borghi più spettacolari della Riviera",
    "day": "2026-12-23",
    "slug": "portofino-e-la-riviera-spunta-l-idea-di-una-piccola-metro-in-galleria"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObGZjRnFkZnk0Y3JkMVVydkh1TFdNWmQxZWNmWldMLTY5amZEV2ZtVkxrNlR4dVQySGRwaGJGRjJmbVZMTHNMc1UtbjEydEE5c0NKdnFBOWlZWTgzTWIteWthQV8wakt4ODl2djRneVVsd3lRZEN0ekZuNHFrcDUyZDBnamJMT05mQm1BZjI1aFhWYjc5ZFEwUmJZbUpwalJZVU5ZYTl0R3gxZVJ4U0RUY2pPN2lIMHotR0tyOC1CWXE2eUFYc0hCMUZOVWFwX1BzUGVPclVkNTRnWF9fQXpQQXdTMDRKQms2ZVZPMTFHSmhxTWoxVVJXWUdpbzdjVG41VjA0ZA?oc=5",
+   "title": "Crollo del cimitero di Camogli, i familiari delle vittime: “L’attuale amministrazione è stata l’unica ad ascoltarci”. Duro attacco alla gestione precedente",
+   "day": "2026-12-24",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMi1TRHd5LW42VlByMzRZUmlqdTFZZnM3ME12cTlLVU1KX1FGeE16R0JzbmVqcV9rZ3dlRzI3T2xHUlJvUmpzeWpKczFhYVhDMllSRm1ETks0NHhyYUNqYVFuaEVGcW5oX3R1amlLY1Zqd3hTVFp4ZnRRazFLR1dkejRoTE9hNGZ3b1E?oc=5",
+   "title": "Rapallo, il 26 dicembre in scena \"A nanna dopo Carosello\". Costanzo (attrice): \"E' una storia familiare\"",
+   "day": "2026-12-24",
+   "slug": "santo-stefano-a-teatro-a-rapallo-una-storia-di-famiglia-nel-nome-di-ca"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFI2QTVQZEdFb041QzZOTG15MjRvVGQzdmRaODcwQXVmXzVEaExqaTlJQlRmQWxfS2pRYW5QRlZZYWRPb0JGN29kT2tIaGZ4aTlzRDFUdFBvcTd4U0hSVC13OE1xX2Z4empoYjluZE1VWkxrQ1hYWnNyQy02N1dNQmN6UHE0QjQ4VnVrR1VrRnpDeG5IYWZIbDBqU0YwTWpCUGNBZHlWSVhuaE1nalY3U2QwdnhNbGV2RWc?oc=5",
+   "title": "Rapallo Nuoto, il nuoto corre tra giovani e Master. E la pallanuoto rischia il futuro olimpico",
+   "day": "2026-12-24",
+   "slug": "rapallo-in-vasca-ragazzi-e-adulti-nuotano-la-pallanuoto-guarda-ai-gioc"
   }
  ],
  "events": [
@@ -1573,15 +1591,26 @@
    "sourceName": "LevanteNews"
   },
   {
-   "title": "Note di Natale a Rapallo",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "town": "Rapallo",
-   "place": "Chiosco della Musica",
-   "sponda": "rapallo",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OV0czbktQUmlWZmQ4a1RyTnZxeVQ0dXgtbmo0Y2xwNzY1N1hCOUF6U19DTGtYWW5IXzFfOXBIbUUydC1KaUZLN3haSnZ0M0k1b1FLUTA0NWdtT1hVRFp5QkxlRUwxaFNreXhVc1dEYzhwSFFwWXVHMFNzQ3E?oc=5",
+   "title": "Villa Durazzo Christmas Tour",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Santa Margherita Ligure",
+   "place": "Villa Durazzo",
+   "sponda": "santa",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUk9OUVJsdkt4WXl3RFhlNkx5Z25nbnlaTzl5SzRSOU1oTFZhSTJOUFYyRU5HZjdmaWlHbEIyS19TUkR2WEUwNldoeFFnd2VpLThJM29ucThESG1KeE5NMHVPaE50UjNRaUFfS1c2VXJhb2dfYmhkRkpYLUM2N2FGc0dYTGcwRFVtZG4wUzlpMTVUd0RxRk13TEdFem11QzhrbVFSazEzeGRPMklNTW5EZEJLQmF3UQ?oc=5",
    "source": "notizie",
-   "sourceName": "101giteinliguria.it"
+   "sourceName": "SevenPress"
+  },
+  {
+   "title": "A nanna dopo Carosello, spettacolo teatrale",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Rapallo",
+   "place": "",
+   "sponda": "rapallo",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMi1TRHd5LW42VlByMzRZUmlqdTFZZnM3ME12cTlLVU1KX1FGeE16R0JzbmVqcV9rZ3dlRzI3T2xHUlJvUmpzeWpKczFhYVhDMllSRm1ETks0NHhyYUNqYVFuaEVGcW5oX3R1amlLY1Zqd3hTVFp4ZnRRazFLR1dkejRoTE9hNGZ3b1E?oc=5",
+   "source": "notizie",
+   "sourceName": "Telenord"
   }
  ],
  "evSeen": [
@@ -1784,6 +1813,10 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdVkwWU5lRmVFQ08xYURTb1NfajhVNElsck9raDdLalZBTjNjWXJkS282aGxLY2FvSXVBYUpSODFQU2xhd0RseDEyX0tvT2NuSGNuVzVCdmtEYmVzY2pHcm5xalNxUzFVdmhPMjVJYTRLbmZCdnBJb0p5bUo1VnFNdkRjcU1RT2RPMlZpYTRtV0FYbzBZczZ3ZUZhb01adVd4Y3p1LVJib25EeTlvZzh4bGlHcFd4VGpkNmRQWmJXdHBnZGk1UWVLUEp5TXk2QQ?oc=5",
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmdvdTFfdi1hME1xUHJvTzIwMDZpbzRsRTVjUWUyYWF2dVdQdElMekFPQUFYb05tZWJXRzhVOW44Wmcwc1ZHSkw1QVM4ZEwyRWlTTzE5bDhVZWFNVVFnOE1wNzlvYVdPZGNxMUxucjl2UkJkZHE2S28wSGJkQW9tR2NIN1ZFZEVRS0I1NUZlSVFOdmRYSXFPM1czY2FiRXpsenE4OUo1UXpNb2hSbTF3?oc=5",
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVC1ES2thQVlZNWdCSXQwRmtJam9hZUdjU3E1b2ZyYUgwRnI2N21UVVVxVXMtdXRYYXZ2dGdTM2MzNXYzY3EtaFVPa2ZBcEJteGg2Nm1OcFk3SXo4dDZheHdGRUZvNkEzd0VsXzR3bmFJQ0I3Ql9GbmRhSW80Wk1LN0xleW92Z0p2SWFDR1Y1amw5ZnktMVlrRWlIRElNZkpFTFFYTDl6THJCazdaYnpZ?oc=5",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQTBDRHZyVnBYeWljVU9iUnhFZmVEcFRrQVhWOTFBNXJwMUxUSHd2SEJuQTcyMW94ekxnREVjTHpMbF9yZENzempfdl9rMjl1d1ItNjg1ZXo1Y0xDT2Q5UlNvME1EQjFqSVcwakc2dTRUeTFxUlUxSEo4Mng1OXk5bXFRSWw5bjBiR3YwVVZwaVBjbkw3elE?oc=5"
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQTBDRHZyVnBYeWljVU9iUnhFZmVEcFRrQVhWOTFBNXJwMUxUSHd2SEJuQTcyMW94ekxnREVjTHpMbF9yZENzempfdl9rMjl1d1ItNjg1ZXo1Y0xDT2Q5UlNvME1EQjFqSVcwakc2dTRUeTFxUlUxSEo4Mng1OXk5bXFRSWw5bjBiR3YwVVZwaVBjbkw3elE?oc=5",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFI2QTVQZEdFb041QzZOTG15MjRvVGQzdmRaODcwQXVmXzVEaExqaTlJQlRmQWxfS2pRYW5QRlZZYWRPb0JGN29kT2tIaGZ4aTlzRDFUdFBvcTd4U0hSVC13OE1xX2Z4empoYjluZE1VWkxrQ1hYWnNyQy02N1dNQmN6UHE0QjQ4VnVrR1VrRnpDeG5IYWZIbDBqU0YwTWpCUGNBZHlWSVhuaE1nalY3U2QwdnhNbGV2RWc?oc=5",
+  "https://news.google.com/rss/articles/CBMihAJBVV95cUxObGZjRnFkZnk0Y3JkMVVydkh1TFdNWmQxZWNmWldMLTY5amZEV2ZtVkxrNlR4dVQySGRwaGJGRjJmbVZMTHNMc1UtbjEydEE5c0NKdnFBOWlZWTgzTWIteWthQV8wakt4ODl2djRneVVsd3lRZEN0ekZuNHFrcDUyZDBnamJMT05mQm1BZjI1aFhWYjc5ZFEwUmJZbUpwalJZVU5ZYTl0R3gxZVJ4U0RUY2pPN2lIMHotR0tyOC1CWXE2eUFYc0hCMUZOVWFwX1BzUGVPclVkNTRnWF9fQXpQQXdTMDRKQms2ZVZPMTFHSmhxTWoxVVJXWUdpbzdjVG41VjA0ZA?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUk9OUVJsdkt4WXl3RFhlNkx5Z25nbnlaTzl5SzRSOU1oTFZhSTJOUFYyRU5HZjdmaWlHbEIyS19TUkR2WEUwNldoeFFnd2VpLThJM29ucThESG1KeE5NMHVPaE50UjNRaUFfS1c2VXJhb2dfYmhkRkpYLUM2N2FGc0dYTGcwRFVtZG4wUzlpMTVUd0RxRk13TEdFem11QzhrbVFSazEzeGRPMklNTW5EZEJLQmF3UQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMi1TRHd5LW42VlByMzRZUmlqdTFZZnM3ME12cTlLVU1KX1FGeE16R0JzbmVqcV9rZ3dlRzI3T2xHUlJvUmpzeWpKczFhYVhDMllSRm1ETks0NHhyYUNqYVFuaEVGcW5oX3R1amlLY1Zqd3hTVFp4ZnRRazFLR1dkejRoTE9hNGZ3b1E?oc=5"
  ]
 }
