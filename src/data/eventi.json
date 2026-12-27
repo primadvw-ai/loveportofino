@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-26T20:06:22.189Z",
+ "updated": "2026-12-27T05:37:06.727Z",
  "events": [
-  {
-   "id": "a-nanna-dopo-carosello-spettacolo-teatrale-2026-12-26",
-   "category": "cultura",
-   "title": "A nanna dopo Carosello, spettacolo teatrale",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "town": "Rapallo",
-   "place": "",
-   "sponda": "rapallo",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMi1TRHd5LW42VlByMzRZUmlqdTFZZnM3ME12cTlLVU1KX1FGeE16R0JzbmVqcV9rZ3dlRzI3T2xHUlJvUmpzeWpKczFhYVhDMllSRm1ETks0NHhyYUNqYVFuaEVGcW5oX3R1amlLY1Zqd3hTVFp4ZnRRazFLR1dkejRoTE9hNGZ3b1E?oc=5",
-   "source": "notizie",
-   "sourceName": "Telenord"
-  },
-  {
-   "id": "nevicata-in-piazzetta-2026-12-26",
-   "category": "altro",
-   "title": "Nevicata in Piazzetta",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "town": "Portofino",
-   "place": "Piazzetta, ore 17",
-   "sponda": "portofino",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTZWTFBXckxYcEthbGctb0xsZ2VEUWxOcnhCYU40SU5lOHowMkJOMWhVTGIzSkNZRlBXTHliSGZENWEyZlk3c3ROaERLdFI2NnFjWEtpc3VKSXZzSFBEXzkzZFhuMmJENHZtRnBmMEl6aGhoMW5SRmZqRWRMLWc1NDhQUUpya0ZjaEQ0bGpOcXRSTHdtNDJfYmFYWmxFZTJNajg1WXVrUU5HbjRHeWc?oc=5",
-   "source": "notizie",
-   "sourceName": "LevanteNews"
-  },
   {
    "id": "concerto-strumentale-con-renato-procopio-e-silvia-schiaffino-2026-12-27",
    "category": "cultura",

@@ -1775,20 +1775,15 @@
    "title": "Rapallo: \"Golf street\", Bena trasformerà porto Riva in campo da gioco",
    "day": "2026-12-26",
    "slug": "a-rapallo-il-golf-scende-in-banchina-porto-riva-diventa-un-campo"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeDJrazhMdGJzZVA5Wk50U2I1YXdKRHprVTlrYkFUaFZUZGhXNzVLaFZDTkF3SjB1OXdSV0Z2RTgwNDBhTTBRa0l3ZG93clk5UG9lb2dLa1R0dDNDZWllOXpwYkZCUFJ1ZWh2UXptZUlsUFAta0YzZnBEeW50Nk43eFRvOVMzd1cyRVc5LUt1M2Q?oc=5",
+   "title": "Genova, i pescatori di Camogli sbarcano in via di Ravecca: “È la nostra ripartenza”",
+   "day": "2026-12-27",
+   "slug": "da-camogli-al-centro-di-genova-i-pescatori-ripartono-da-via-di-ravecca"
   }
  ],
  "events": [
-  {
-   "title": "Nevicata in Piazzetta",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "town": "Portofino",
-   "place": "Piazzetta, ore 17",
-   "sponda": "portofino",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTZWTFBXckxYcEthbGctb0xsZ2VEUWxOcnhCYU40SU5lOHowMkJOMWhVTGIzSkNZRlBXTHliSGZENWEyZlk3c3ROaERLdFI2NnFjWEtpc3VKSXZzSFBEXzkzZFhuMmJENHZtRnBmMEl6aGhoMW5SRmZqRWRMLWc1NDhQUUpya0ZjaEQ0bGpOcXRSTHdtNDJfYmFYWmxFZTJNajg1WXVrUU5HbjRHeWc?oc=5",
-   "source": "notizie",
-   "sourceName": "LevanteNews"
-  },
   {
    "title": "Villa Durazzo Christmas Tour",
    "start": "2026-12-27",
@@ -1799,17 +1794,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUk9OUVJsdkt4WXl3RFhlNkx5Z25nbnlaTzl5SzRSOU1oTFZhSTJOUFYyRU5HZjdmaWlHbEIyS19TUkR2WEUwNldoeFFnd2VpLThJM29ucThESG1KeE5NMHVPaE50UjNRaUFfS1c2VXJhb2dfYmhkRkpYLUM2N2FGc0dYTGcwRFVtZG4wUzlpMTVUd0RxRk13TEdFem11QzhrbVFSazEzeGRPMklNTW5EZEJLQmF3UQ?oc=5",
    "source": "notizie",
    "sourceName": "SevenPress"
-  },
-  {
-   "title": "A nanna dopo Carosello, spettacolo teatrale",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "town": "Rapallo",
-   "place": "",
-   "sponda": "rapallo",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMi1TRHd5LW42VlByMzRZUmlqdTFZZnM3ME12cTlLVU1KX1FGeE16R0JzbmVqcV9rZ3dlRzI3T2xHUlJvUmpzeWpKczFhYVhDMllSRm1ETks0NHhyYUNqYVFuaEVGcW5oX3R1amlLY1Zqd3hTVFp4ZnRRazFLR1dkejRoTE9hNGZ3b1E?oc=5",
-   "source": "notizie",
-   "sourceName": "Telenord"
   }
  ],
  "evSeen": [
@@ -2057,6 +2041,9 @@
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSldxeVA5Zm9uYXRqLUg5TmFzQThqLTRlQW96NUFMU3FYOUFXd1pmTTNKeUd2eWdjN2l0MW9iY2tVX0oyZEtSSFY5SW5jQjVBcG1sRjJfSkxhZG1qNkh1ODNha1B2N2xJaTA3LXRNRnhmSVVZSUZ4eXlLR3c2eF9CeEIxT2VibUJXYWktbWRQMUI4eTJKY05SWWpZNjBXMExIbU9sODR3?oc=5",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDlZWmowYjl6UGluRDJ3SUE1R1FmOFY2OTFlZWlfcW5jQzRyVS1DYW1FU0hkLWJRZEhwQ0czQkg1TXV2QkRVX0hUVlpFN3prcWtialJJdFdaaHo1S2ZBbHlMRWdBN3QzUU1yVFZRWjlhdnJ2a1EtcWh3SUY2bWNTRWxiRDZLb00weWxMQ3NJVVlmbmltUno5cVk4d1d3RWpDbVJUQU53?oc=5",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUhBVUN3RkVfN0N1MWpTVXI2YmM2OFlYUm9uNG9BOFhBZE5ER00tLVZ1M254MExia3hkSjRfSXVsTzRuWDc5OERwN0pRUVFNejhpMGlZSDI1NWVDdjdkbnFHTzJTRjdtUklJUjNRVmxJUHp6UkV4c2hQbmQtMmUtd0t1ZVFnR2IzZDZkQktCaDR2VHVHYzlQdm9TTm4tcDB6?oc=5",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmhNemZZYXRndC1jcUp1dUg0ZjdLYnFiM1JpbkNMaU1vLUVVTGJEYXJWOEgtaUk3NElXX3RJaWN6OEVvS1pPZnJTYmh6bV9JMUQwejZESnM2d0tyNjdtSmNfcEtRZ2FVUE1yWTktbTFjNDhNMm5SRW5CcmZsbzM4Sk10S0tUYzVmWFJiMzVVV3Njc1Q0S3dYSUNBVHRYb3VyTHFEWW1tSQ?oc=5"
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmhNemZZYXRndC1jcUp1dUg0ZjdLYnFiM1JpbkNMaU1vLUVVTGJEYXJWOEgtaUk3NElXX3RJaWN6OEVvS1pPZnJTYmh6bV9JMUQwejZESnM2d0tyNjdtSmNfcEtRZ2FVUE1yWTktbTFjNDhNMm5SRW5CcmZsbzM4Sk10S0tUYzVmWFJiMzVVV3Njc1Q0S3dYSUNBVHRYb3VyTHFEWW1tSQ?oc=5",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeDJrazhMdGJzZVA5Wk50U2I1YXdKRHprVTlrYkFUaFZUZGhXNzVLaFZDTkF3SjB1OXdSV0Z2RTgwNDBhTTBRa0l3ZG93clk5UG9lb2dLa1R0dDNDZWllOXpwYkZCUFJ1ZWh2UXptZUlsUFAta0YzZnBEeW50Nk43eFRvOVMzd1cyRVc5LUt1M2Q?oc=5",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ2wtNG9fTkJfenpZS3ZyVnZnMTZWRzhCUzFuZzhGc1BZa1pBZ2JDR3d0Nncya0J6R25qcTJZWk9SQ01EVEdXSl8zU0JuZVhTT20tUHVQOGV0N0djcUktRzBVMExiUzdQVUhtek9iWXNHRXNTZHJ5NmcyMnprWUNTWUdvNXQ1a0tqTEdjUHJKc0ZVSm5zZjc4NTQ3cjItV3ZiR2JmNXFGR1NwdGpnT2tZd29hTmJMWXZmOVp2S245ZG1vQTUtcnFqQXdKRDBocUV3TTh6dkNB?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVlXWTJ5cUlxY0l1d1ZmTkZfQzA5RmFXOFIxVFgwVkxXZEhmSF9BUFktWWF4cVBLelNFMXRscUtFVU0wMnduVnl6ay1Wci1aeUo5aGYyZUVUdmE1LWlnSW1qajhkX0YzbU1SNDYyTHlNT24wZ18tbGtmbWpqZm9OdkliYWJiQ1YtdFNTR1FCcHctSGJUMExJV011QU80YjhSYVZibmhaQmFuTzQ?oc=5"
  ]
 }
