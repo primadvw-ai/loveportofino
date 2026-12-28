@@ -136,6 +136,28 @@
      "sponda": "rapallo",
      "url": "https://iltaccodibacco.it/santa-margherita-ligure/",
      "sourceName": "Il Tacco di Bacco"
+    },
+    {
+     "title": "Capodanno 2027 a teatro con Andrea Di Marco",
+     "category": "cultura",
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "town": "Camogli",
+     "place": "Teatro Sociale",
+     "sponda": "camogli",
+     "url": "https://www.mentelocale.it/genova/140742-capodanno-teatro-andrea-marco.htm",
+     "sourceName": "Mentelocale"
+    },
+    {
+     "title": "Reminiscences, concerto per il Giorno della Memoria",
+     "category": "cultura",
+     "start": "2027-01-27",
+     "end": "2027-01-27",
+     "town": "Camogli",
+     "place": "Teatro Sociale, piazza Matteotti 5",
+     "sponda": "camogli",
+     "url": "https://www.mentelocale.it/genova/150581-reminiscences.htm",
+     "sourceName": "Mentelocale"
     }
    ]
   },
