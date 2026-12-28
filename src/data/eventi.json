@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-28T06:14:48.503Z",
+ "updated": "2026-12-28T17:34:55.360Z",
  "events": [
+  {
+   "id": "capodanno-2027-a-teatro-con-andrea-di-marco-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno 2027 a teatro con Andrea Di Marco",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Camogli",
+   "place": "Teatro Sociale",
+   "sponda": "camogli",
+   "url": "https://www.mentelocale.it/genova/140742-capodanno-teatro-andrea-marco.htm",
+   "sourceName": "Mentelocale",
+   "source": "redazione"
+  },
   {
    "id": "concerto-di-capodanno-con-l-orchestra-di-rapallo-jean-sibelius-2027-01-01",
    "category": "cultura",
@@ -12,6 +25,19 @@
    "sponda": "rapallo",
    "url": "https://iltaccodibacco.it/santa-margherita-ligure/",
    "sourceName": "Il Tacco di Bacco",
+   "source": "redazione"
+  },
+  {
+   "id": "reminiscences-concerto-per-il-giorno-della-memoria-2027-01-27",
+   "category": "cultura",
+   "title": "Reminiscences, concerto per il Giorno della Memoria",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "town": "Camogli",
+   "place": "Teatro Sociale, piazza Matteotti 5",
+   "sponda": "camogli",
+   "url": "https://www.mentelocale.it/genova/150581-reminiscences.htm",
+   "sourceName": "Mentelocale",
    "source": "redazione"
   },
   {
