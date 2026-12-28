@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-27T20:38:19.621Z",
+ "updated": "2026-12-28T06:14:48.503Z",
  "events": [
-  {
-   "id": "concerto-strumentale-con-renato-procopio-e-silvia-schiaffino-2026-12-27",
-   "category": "cultura",
-   "title": "Concerto strumentale con Renato Procopio e Silvia Schiaffino",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Rapallo",
-   "place": "Chiesa di San Pietro",
-   "sponda": "rapallo",
-   "url": "https://iltaccodibacco.it/santa-margherita-ligure/",
-   "sourceName": "Il Tacco di Bacco",
-   "source": "redazione"
-  },
-  {
-   "id": "villa-durazzo-christmas-tour-2026-12-27",
-   "category": "altro",
-   "title": "Villa Durazzo Christmas Tour",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Santa Margherita Ligure",
-   "place": "Villa Durazzo",
-   "sponda": "santa",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUk9OUVJsdkt4WXl3RFhlNkx5Z25nbnlaTzl5SzRSOU1oTFZhSTJOUFYyRU5HZjdmaWlHbEIyS19TUkR2WEUwNldoeFFnd2VpLThJM29ucThESG1KeE5NMHVPaE50UjNRaUFfS1c2VXJhb2dfYmhkRkpYLUM2N2FGc0dYTGcwRFVtZG4wUzlpMTVUd0RxRk13TEdFem11QzhrbVFSazEzeGRPMklNTW5EZEJLQmF3UQ?oc=5",
-   "source": "notizie",
-   "sourceName": "SevenPress"
-  },
   {
    "id": "concerto-di-capodanno-con-l-orchestra-di-rapallo-jean-sibelius-2027-01-01",
    "category": "cultura",
