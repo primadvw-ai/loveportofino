@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-29T06:59:08.028Z",
+ "updated": "2026-12-29T16:30:17.540Z",
  "events": [
+  {
+   "id": "andrea-di-marco-raddoppia-per-san-silvestro-2026-12-31",
+   "category": "altro",
+   "title": "Andrea Di Marco raddoppia per San Silvestro",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Camogli",
+   "place": "",
+   "sponda": "camogli",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZWZhdzF6RGZVakhfMUdqNnZ4NGtKNEFRLXM1eWNwb0Jkc0Rmbkg1alRpMUVTLUVQNVVQTUZNTW4zYWpPOXZ0R0pZU0VYbmFDUlNWRVlmQ2xzaVBnYzhwa2hJYlJFdDhwX2kxWFBvSUhmR0xaMTdfeTlLMjl6d1l2aFpqLUNRTmFNdFVkMWZMb2g1eGJpWXhiRlZNcGNkZFp0dGtDUUlvbC1VTF9qdjk0UFA4X2JEQnVLbzdqZUF1b1JTMjZwRTRjQzloS3VKeURSMXNJYjFlNWVVY3hOdEowaEx5dTlObjg?oc=5",
+   "source": "notizie",
+   "sourceName": "FarodiRoma"
+  },
+  {
+   "id": "capodanno-2027-a-rapallo-dj-set-e-brindisi-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno 2027 a Rapallo: dj set e brindisi",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Rapallo",
+   "place": "Chiosco della Musica",
+   "sponda": "rapallo",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWRfR0lEbmpPYmlQRUxtVVNhMnpLM2VYUHc1NHpGaTc5akhvdGpaY2pPT1pjekM4MGJtZ1l3eW9xaE04VmotY19GRjVVeGl0N2JmSlZGQnhSa3VSbEZDcnRIUW1YamZ1TUJvQXFKUy1Nc0ZBbmlzdGZHcFpxSEZuVWh1YzhfY3J6Tjl3elZCZ3B5YlZnamJwalF1YUZzYkd2S1R4SjRUNTE2UzVmZExPVg?oc=5",
+   "source": "notizie",
+   "sourceName": "Mentelocale"
+  },
   {
    "id": "capodanno-2027-a-teatro-con-andrea-di-marco-2026-12-31",
    "category": "cultura",
@@ -13,6 +39,32 @@
    "url": "https://www.mentelocale.it/genova/140742-capodanno-teatro-andrea-marco.htm",
    "sourceName": "Mentelocale",
    "source": "redazione"
+  },
+  {
+   "id": "capodanno-2027-in-piazzetta-con-musica-e-dj-set-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno 2027 in Piazzetta con musica e dj set",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Portofino",
+   "place": "Piazzetta",
+   "sponda": "portofino",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3d4UHd0SlV6VUtSYTdWUkJ6MDEyZDh0NFRfRmVySUdROUs3bGpES3laaV9WZXp5bnpGRlRFN2EzR3RIdVZfN0gzaUJwZFVOMUJ1dU43SHQzbl9oTVY4QVZxSzNsQTYzY0VXdXVWMUMwb2lFUEJ2VmhocFdtanVGdzBKN0lJY19lcVZoLWxRekRwb1lNd01fZ2QzVEx0YkV0YjJCUlNnaw?oc=5",
+   "source": "notizie",
+   "sourceName": "Mentelocale"
+  },
+  {
+   "id": "capodanno-a-camogli-falo-in-spiaggia-e-les-criko-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno a Camogli: falò in spiaggia e Les Crikò",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Camogli",
+   "place": "Spiaggia di Camogli",
+   "sponda": "camogli",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkJqN3hhWlZmQWFZQ182cjMza1lFOFo1THFkcGE2R2tTNm5RQ1VSbUZUdGRRRi1aS2RXbC1rcTJqdkIxd2JvT0lxNHdGQldPVXJHUjJXN0tma1RUOHhYMmRqRVBfalB2TTZMSi1ORTZpUUVSbTVrRW92SkFWUnhadnNERkpfN0g2dTE4TlZtb0RmaW1kZ0prWEJ5Q2s?oc=5",
+   "source": "notizie",
+   "sourceName": "Mentelocale"
   },
   {
    "id": "concerto-di-capodanno-con-l-orchestra-di-rapallo-jean-sibelius-2027-01-01",
