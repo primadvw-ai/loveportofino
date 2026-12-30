@@ -8,6 +8,7 @@ image: "/img/hero-2.jpg"
 source: "Genova24"
 sourceUrl: "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3Q3OVJmaHUySldZUjRFWWJOTmxCNE9TMkprd0R4aEljdGgtVXhwVnhxRG00U0h6Q1lTZWVnRUVocGF6eVRzMk5nQ2tMLUNGVHl3UzdOX29rR0h2dXRqN0pNcUFKVUFFYmdFOEFQZGFFYUotblhJenJ3aTYtdFlFRkt6MkpYUmY4Y1BVSjd6Rzk?oc=5"
 news: true
+draft: true
 ---
 Die Cooperativa Pescatori Camogli, die Fischereigenossenschaft des Küstenorts, ist nun auch in Genua vertreten. In der Via Ravecca im Stadtzentrum hat sie eine eigene Anlaufstelle eingeweiht.
 

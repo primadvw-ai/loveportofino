@@ -103,11 +103,11 @@ const CHOICE_SCHEMA = { type: 'object', properties: { scelte: { type: 'array', i
 
 const EDITOR = `Sei la redazione di Loveportofino (loveportofino.eu), portale su Portofino e il Golfo del Tigullio (Santa Margherita Ligure, Camogli, San Fruttuoso, Rapallo e Zoagli), per chi lo visita e per chi ci vive, in italiano, tedesco e inglese.`;
 
-async function choose(cands, n) {
+async function choose(cands, n, published = []) {
   const list = cands.map((c, i) => `${i}. [${c.sourceName}${c.town ? ', ' + c.town : ''}] ${c.title}\n   ${(c.excerpt || '').slice(0, 280)}`).join('\n');
   const out = await ask(
-    `${EDITOR} Scegli le notizie da riprendere. Preferisci: eventi e concerti, mare e porti, battelli e viabilità, aperture e chiusure, locali e ristoranti, sagre, focaccia e prodotti tipici, sentieri del Parco di Portofino, novità per turisti e residenti, cultura, sport e vela. Scarta: cronaca nera, incidenti, politica locale e amministrazione, bandi e avvisi pubblici, necrologi, pubblicità, notizie fuori dal Tigullio (Genova città, Chiavari, Sestri Levante, La Spezia: no), doppioni della stessa notizia. Restituisci gli indici scelti.`,
-    `Scegli al massimo ${n} notizie, la più interessante per prima. Se nessuna è adatta, restituisci una lista vuota.\n\n${list}`,
+    `${EDITOR} Scegli le notizie da riprendere. Preferisci: eventi e concerti, mare e porti, battelli e viabilità, aperture e chiusure, locali e ristoranti, sagre, focaccia e prodotti tipici, sentieri del Parco di Portofino, novità per turisti e residenti, cultura, sport e vela. Scarta: cronaca nera, incidenti, politica locale e amministrazione, bandi e avvisi pubblici, necrologi, pubblicità, notizie fuori dal Tigullio (Genova città, Chiavari, Sestri Levante, La Spezia: no), doppioni della stessa notizia.  Scarta anche: sport locale minore (risultati di partite, campionati locali, settori giovanili), salvo grandi eventi sportivi aperti al pubblico; notizie senza un fatto concreto e utile per chi visita o vive la zona; notizie sullo stesso fatto di una già pubblicata dalla redazione negli ultimi giorni (elenco nel messaggio), anche se raccontato da un'altra fonte o con parole diverse; più notizie sullo stesso fatto nella lista: tienine al massimo una. Meglio nessuna notizia che una notizia debole o ripetuta. Restituisci gli indici scelti.`,
+    `Scegli al massimo ${n} notizie, la più interessante per prima. Se nessuna è adatta, restituisci una lista vuota.\n\n${list}${published.length ? '\n\nGià pubblicate dalla redazione negli ultimi giorni (non riprendere lo stesso fatto):\n' + published.map((t) => '- ' + t).join('\n') : ''}`,
     400,
     CHOICE_SCHEMA,
   );
@@ -221,6 +221,14 @@ async function main() {
   const seenUrls = new Set(done.items.filter((d) => !d.failed || d.skipped).map((d) => d.url));
   const recentTitles = done.items.slice(-120).map((d) => d.title);
   const cutoff = Date.now() - 1000 * 60 * 60 * 48;
+  // Titoli dei nostri articoli degli ultimi 5 giorni: servono a evitare doppioni da fonti diverse
+  const fromDay = romeDate(new Date(Date.now() - 5 * 864e5));
+  const publishedTitles = [];
+  for (const d of done.items) {
+    if (!d.slug || !d.day || d.day < fromDay) continue;
+    try { const md = await readFile(new URL(`it/${d.slug}.md`, ART), 'utf8'); const m = md.match(/^title: (.*)$/m); if (m) publishedTitles.push(JSON.parse(m[1])); } catch {}
+  }
+  const published = publishedTitles.slice(-60);
   const cands = [];
   for (const it of feed.items) {
     if (seenUrls.has(it.url) || new Date(it.date) < cutoff) continue;
@@ -231,7 +239,7 @@ async function main() {
   }
   if (!cands.length) { log('nessuna notizia nuova da valutare.'); return; }
 
-  const picked = await choose(cands, quota);
+  const picked = await choose(cands, quota, published);
   // Le notizie scartate non vengono riproposte
   for (const [i, c] of cands.entries()) if (!picked.includes(i)) done.items.push({ url: c.url, title: c.title, day: today, skipped: true });
 
@@ -245,6 +253,9 @@ async function main() {
       const text = src || `${it.title}\n${it.excerpt}`;
       const a = await write(it, text);
       if (!a?.it?.title || !a?.it?.body) throw new Error('testo incompleto');
+      const twin = published.find((t) => similar(t, a.it.title) >= 0.5);
+      if (twin) { done.items.push({ url: it.url, title: it.title, day: today, skipped: true }); log(`scartata (doppione di "${twin}"): ${it.title}`); continue; }
+      published.push(a.it.title);
       let base = slug(a.it.title);
       let s = base, k = 2;
       while (existsSync(new URL(`it/${s}.md`, ART))) s = `${base}-${k++}`;

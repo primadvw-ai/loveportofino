@@ -8,6 +8,7 @@ image: "/img/hero-1.jpg"
 source: "ildenaro.it"
 sourceUrl: "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzVYcFIwOG40Zmc0cTdQN0FaanVYUlBOZHJwZktGOV9GQmVQeXE2ZkEtb2dlSC1aN2pQX2NBRW1SZ09weEVmNWRNcmNHN0JhRzRrcUMwWklSUjU2VG1XaVFOQURkZFZlRS01Z1BZeUh0OE85RGlZc3BYRkpvRUowSHduampYSVJndzBkWi1vTm1GNkV1YVBBaS0ybzJ2SnBFQXN3YlpTRmJGWW9P?oc=5"
 news: true
+draft: true
 ---
 Un nuovo primato per Portofino. Il quotidiano britannico The Telegraph ha scelto lo Splendido come miglior hotel del mondo.
 

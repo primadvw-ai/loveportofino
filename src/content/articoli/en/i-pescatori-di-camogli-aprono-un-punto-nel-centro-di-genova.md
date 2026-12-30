@@ -8,6 +8,7 @@ image: "/img/hero-2.jpg"
 source: "Genova24"
 sourceUrl: "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3Q3OVJmaHUySldZUjRFWWJOTmxCNE9TMkprd0R4aEljdGgtVXhwVnhxRG00U0h6Q1lTZWVnRUVocGF6eVRzMk5nQ2tMLUNGVHl3UzdOX29rR0h2dXRqN0pNcUFKVUFFYmdFOEFQZGFFYUotblhJenJ3aTYtdFlFRkt6MkpYUmY4Y1BVSjd6Rzk?oc=5"
 news: true
+draft: true
 ---
 The Cooperativa Pescatori Camogli, the fishermen's cooperative of the seaside town, has arrived in Genoa. It has opened its own point in Via Ravecca, in the city centre.
 
