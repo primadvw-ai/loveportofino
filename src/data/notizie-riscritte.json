@@ -2075,6 +2075,18 @@
    "title": "Cambia la gestione dell’edicola di Ruta di Camogli",
    "day": "2026-12-30",
    "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWo0V3ZGZFpPdDlWd3VUYWlrWE5lcHFmTlNBZUlHNUM0QmhaZzVSdEw0TEx2Z0pmS0o4LVlyTS1YeUN1R3V5d2xlb1dVNk9Wa3lVTHNJXzRHcXp5NGE4QkZ1SnUwNXRRYjF4S2ZnZUdTVDktWHJHV2x3bmdXX1Nsdko4UHpqNnNrSkwwdi1GMm5hY1lLdkVmdDNvOGZ2bE10N0FpaG5JQQ?oc=5",
+   "title": "Excelsior Palace Portofino Coast: the spa that harmonises with the sea (Liguria)",
+   "day": "2026-12-31",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1dxSndpVUNSMTIzd0NWMG1yX09wNGp6VWhRd1FqejRrWEFPLUd6M2U1anhrd1JPSUtFZHdSNG9nNGZqdzR6S3lFZ2o3MWlFRG13dHFaQ1VlRks2OTgtc3p6V0NhQWlmSWIwbndmYVJVeEl3c1dqZ1c0TTBRUXVua0c1dkNqTE9RNEw0?oc=5",
+   "title": "Caccia al tesoro a Rapallo: le carte di Luciano Bottaro per le vie della città",
+   "day": "2026-12-31",
+   "slug": "rapallo-si-gioca-per-strada-sulle-tracce-delle-carte-di-luciano-bottar"
   }
  ],
  "events": [
@@ -2448,6 +2460,11 @@
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFpmTHU0OXJGSGVFQU5Sc01VUFNCU1p1aHlELUVnTmYyX3hmQzg1SHo0RmRpOHJudVdVTEpuLXhPOXl3RHNVMjQzRFd4X2p2T2xRRUJEQlk4cGYtdkdlT1IyeDBvVms3Mjd6bUkwbTdKeDhwVWxPWU0zSVlnaEFrTUFOSG5Uc2V5LVVzejdhSFJManJXdnlvUEV1M2JzTmNBYTI0ZW9wbFM?oc=5",
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV1FzUzNMdUllazZXRnd3V1lwaVV5emN5WjhhN05fMl9pWGpFRnNUbXZGVVBoOU1KUDFjdlJqbnE5bFlNUFFDYnd2RjN0QVdZVmJXTVRMaWZDV19MWWtGWmNQUU9IVjdHUUFrLUxPWGtCS1BfMjRuSEh5NE84YTc2SmlXanVTc1FVaFhRTmRaZVdVNjVLYjFNRU1MRVVwenNHbG44Q04tbWRrNmdiVVJ0SjhhZ0xKRHpkOHQ0NGlZSDcxQXFFNWYwTThFMEx4dFQ5ZGVQSFF3TlBacWc?oc=5",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaW5kY2NGQ3VncDlvWTBsdk1lRkdiMmM0cVpXZFptWThOQVh5amNZVElTZThfSUtadWVzbEhnMUluSmxYeEpicmpIR1JxNC1FSy1oeHc0ZkxwcVhOMG9NQzBZX0RRTjlhNkdNS0k3V0xKS2g0S2luVVFrZjRfaWI5U0Y4em4xa3JmUUk0RjdNX3pLcG1rbEdRQlN4RTF1aENXaVNhcUpXbTNBNXM?oc=5",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMG96S2RpbDN3UmYzZ0c3RG1UMng0Y01QX3ZUa0dMbm5TSnNhTWFHLW1WYjlZSzYyT1JOcWpHRHZuVEtsWmVlNlNNY0xMQkVleF9RYkVXdkUyYldmZHNzWm1hYjhLSjVjdFJSemNNWDRleTFiOFRyVXZZWTRnY2FUZFRrUWxtWktFTGc?oc=5"
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMG96S2RpbDN3UmYzZ0c3RG1UMng0Y01QX3ZUa0dMbm5TSnNhTWFHLW1WYjlZSzYyT1JOcWpHRHZuVEtsWmVlNlNNY0xMQkVleF9RYkVXdkUyYldmZHNzWm1hYjhLSjVjdFJSemNNWDRleTFiOFRyVXZZWTRnY2FUZFRrUWxtWktFTGc?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmdrdGN5dGpCNlpZV282LXE2UHNBZ0VQZWtzY2RKUzVYMjRxZXJMc3MzRW1GMXpOcDlWWWZ5cUlMRnB5ZnBMVFhNYnQ1ZXhNMGMtUFBJc25PSWdkbm56akk0Vjl3R2FOQk9oU3NIemZXbVdjeWRhZGdrb0FDUzFJUUtjdVo1YTRuaUthX1FJQXBEblFyLUR0dXVUaXJjOUEwOFh5cW9WOWlmbk9s?oc=5",
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTHk2XzR0VDExMGZESUp5MEQxbTVVdVRCcUlqckZNUkdIUzVwQkI0dmNkTGg4RjZWTklMT1JzUWRrSXdleUFtbUIzQzlfSDUzQjNmOGc3WG5pd1V3UGc0R0pJM2loTi1iX2hxTVhmYjAzMy1HZmdwU1VVenNPVVZCb2Y2RFFkVDhTdUtCZkVOVWQxcVVxQmJyVS1NeHFMOVhOMi1UQlRDN2paekFYRXh0MFFid29STlZFQUM1emwyeC1PRVVzaDU5QmV6TVNLZThKQ0w4WUExQkZxQURjSE1NXzlkSk5JaFRwR0c4Rg?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb2lQUEFCT3pHWFY1YnpBZ19LMWw1emEwZ2s4MEpBMWhJT3N0VTZ5QkJVbHc3MVk0ZTFtanBlRUJMT3lhd1l6clVNSzVvMFo2eEh6NFpmTXVWbHE1QUg2NXJaaGhUdndReWlxMktFdk0xUE12VWxqRDR5cEhjSDRGOWUtbjJjU0lCOFNWSDZqS1N6NXRZa2J3UHQ3T1R4RTJvQjVOMW1lNlRlTFBXcWsw?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWo0V3ZGZFpPdDlWd3VUYWlrWE5lcHFmTlNBZUlHNUM0QmhaZzVSdEw0TEx2Z0pmS0o4LVlyTS1YeUN1R3V5d2xlb1dVNk9Wa3lVTHNJXzRHcXp5NGE4QkZ1SnUwNXRRYjF4S2ZnZUdTVDktWHJHV2x3bmdXX1Nsdko4UHpqNnNrSkwwdi1GMm5hY1lLdkVmdDNvOGZ2bE10N0FpaG5JQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1dxSndpVUNSMTIzd0NWMG1yX09wNGp6VWhRd1FqejRrWEFPLUd6M2U1anhrd1JPSUtFZHdSNG9nNGZqdzR6S3lFZ2o3MWlFRG13dHFaQ1VlRks2OTgtc3p6V0NhQWlmSWIwbndmYVJVeEl3c1dqZ1c0TTBRUXVua0c1dkNqTE9RNEw0?oc=5"
  ]
 }
