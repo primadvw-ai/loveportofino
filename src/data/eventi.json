@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-31T16:21:38.783Z",
+ "updated": "2027-01-01T06:44:21.806Z",
  "events": [
-  {
-   "id": "andrea-di-marco-raddoppia-per-san-silvestro-2026-12-31",
-   "category": "altro",
-   "title": "Andrea Di Marco raddoppia per San Silvestro",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "town": "Camogli",
-   "place": "",
-   "sponda": "camogli",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZWZhdzF6RGZVakhfMUdqNnZ4NGtKNEFRLXM1eWNwb0Jkc0Rmbkg1alRpMUVTLUVQNVVQTUZNTW4zYWpPOXZ0R0pZU0VYbmFDUlNWRVlmQ2xzaVBnYzhwa2hJYlJFdDhwX2kxWFBvSUhmR0xaMTdfeTlLMjl6d1l2aFpqLUNRTmFNdFVkMWZMb2g1eGJpWXhiRlZNcGNkZFp0dGtDUUlvbC1VTF9qdjk0UFA4X2JEQnVLbzdqZUF1b1JTMjZwRTRjQzloS3VKeURSMXNJYjFlNWVVY3hOdEowaEx5dTlObjg?oc=5",
-   "source": "notizie",
-   "sourceName": "FarodiRoma"
-  },
   {
    "id": "capodanno-2027-a-rapallo-dj-set-e-brindisi-2026-12-31",
    "category": "cultura",
@@ -26,19 +13,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWRfR0lEbmpPYmlQRUxtVVNhMnpLM2VYUHc1NHpGaTc5akhvdGpaY2pPT1pjekM4MGJtZ1l3eW9xaE04VmotY19GRjVVeGl0N2JmSlZGQnhSa3VSbEZDcnRIUW1YamZ1TUJvQXFKUy1Nc0ZBbmlzdGZHcFpxSEZuVWh1YzhfY3J6Tjl3elZCZ3B5YlZnamJwalF1YUZzYkd2S1R4SjRUNTE2UzVmZExPVg?oc=5",
    "source": "notizie",
    "sourceName": "Mentelocale"
-  },
-  {
-   "id": "capodanno-2027-a-teatro-con-andrea-di-marco-2026-12-31",
-   "category": "cultura",
-   "title": "Capodanno 2027 a teatro con Andrea Di Marco",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "town": "Camogli",
-   "place": "Teatro Sociale",
-   "sponda": "camogli",
-   "url": "https://www.mentelocale.it/genova/140742-capodanno-teatro-andrea-marco.htm",
-   "sourceName": "Mentelocale",
-   "source": "redazione"
   },
   {
    "id": "capodanno-2027-in-piazzetta-con-musica-e-dj-set-2026-12-31",
